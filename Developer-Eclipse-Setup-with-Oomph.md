@@ -2,11 +2,10 @@ The Eclipse setup with Oomph allows to automatically create a fully configured E
 Note that we recommend installing a new instance of Eclipse even if you already have one for other purposes.
 There is no problem having multiple Eclipse installations on the same machine, and separate installations help prevent cross-project problems.
 
-## Prerequisites
-
+**Prerequisites:**
 - Java 11 or up (use OpenJDK or [download from Oracle](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html))
 
-## Guide
+**Guide:**
 
 1. Go to the [Eclipse download site](https://www.eclipse.org/downloads/index.php) (https://www.eclipse.org/downloads/index.php) and download the Eclipse Installer for your platform.
 The site does not advertise that it ships the Oomph Eclipse Installer but downloading Eclipse with the orange download button will give you the installer.\
