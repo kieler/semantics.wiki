@@ -13,7 +13,7 @@ The site does not advertise that it ships the Oomph Eclipse Installer but downlo
 **You can skip this step if you already have the installer available on your system.**
 
 2. Starting the installer for the first time will open a window that looks like the following (**if you have previously followed these steps, skip to step 4**):\
-[[img/oomph/simple_view.png | width=450px]]
+[[img/oomph/simple_view.png | width=350px]]
 
 3. Click the Hamburger button at the top right corner and switch to "Advanced Mode".
 
@@ -24,8 +24,8 @@ Then press Next to continue with the project section.\
 
 5. Next, we need to register the KIELER Semantics specific setup in Oomph **(only the first time you use the installer)**.
 Click the green Plus button at the top right corner.
-Select "Github Projects" as catalog and paste the following URL into the "Resource URI" field:
-`https://raw.githubusercontent.com/kieler/semantics/master/oomph/kieler-semantics-developers.setup`.
+Select "Github Projects" as catalog and paste the following URL into the "Resource URI" field:\
+`https://raw.githubusercontent.com/kieler/semantics/master/oomph/kieler-semantics-developers.setup`\
 Then press OK.
 
 6. Now Oomph lists the KIELER Semantics setup in the "<User>" directory of the "Github Projects" catalog.
