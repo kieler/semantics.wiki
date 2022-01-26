@@ -28,7 +28,7 @@ Select "Github Projects" as catalog and paste the following URL into the "Resour
 `https://raw.githubusercontent.com/kieler/semantics/master/oomph/kieler-semantics-developers.setup`\
 Then press OK.
 
-6. Now Oomph lists the KIELER Semantics setup in the "<User>" directory of the "Github Projects" catalog.
+6. Now Oomph lists the KIELER Semantics setup in the "\<User\>" directory of the "Github Projects" catalog.
 Check the KIELER Semantics entry.
 A new entry for KIELER Semantics will appear in the table at the bottom of the window.
 Click Next.\
