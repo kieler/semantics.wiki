@@ -57,13 +57,15 @@ You will see a Welcome page that you can close.
 
 10. In the new Eclipse, it may automatically start building the project, or it may pop up an "Eclipse Updater" dialog.
 If neither happens, you can click the button with the yellow and blue cycling arrows in the status bar at the bottom.
-Oomph will perform various operations to configure the Eclipse environment, including the initial code generation for the LF language.
+Oomph will perform various operations to configure the Eclipse environment.
 This may take some time.
 Wait until the setup is finished.
 
 11. When the setup dialog is closed, your KIELER development IDE is ready.
 Probably, Eclipse is still compiling some code but when this is finished as well, all error markers on the project should have disappeared.
-Now, you can start a runtime Eclipse to test the actual KIELER end-user IDE.
+If the build ends up with "Project 'xyz' is missing required source folder: 'xtend-gen'" errors, please go to Project -> Clean..., select Clean all project and click Clean.
+This should fix this problem.
+When all project are buit, you can start a runtime Eclipse to test the actual KIELER end-user IDE.
 In the toolbar, click on the small arrow next to the green Start button.
 There should be an entry named KIELER in the Eclipse Application category. If not you should wait until the initial build has finished, then restart your Eclipse and try again.\
 [[img/oomph/run_configurations.png | width=550px]]\
