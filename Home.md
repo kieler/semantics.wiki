@@ -18,8 +18,8 @@ for simulation runs). Hence the focus of this project is the
 comprehensibility of diagrams, improve development and maintenance time,
 and improve the analysis of dynamic behavior.
 
-This project is a continuation of [the old KIEL
-project](http://www.informatik.uni-kiel.de/rtsys/kieler/kiel/). The main
+This project is a continuation of the old _KIEL_
+project. The main
 differences are that KIELER aims to integrate a variety of modeling
 languages (not just Statecharts), and that it integrates into the rich
 client platform [Eclipse](http://www.eclipse.org/). It attempts a tight
