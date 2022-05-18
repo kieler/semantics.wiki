@@ -63,7 +63,11 @@ Our layout infrastructure and algorithms are available under the
 umbrella of the Eclipse Foundation as the [Eclipse Layout Kernel
 (ELK)](http://www.eclipse.org/elk) project.
 
-[Learn more about layout](Eclipse_Layout_Kernel_ELK_)
+Most of the KIELER layout components are now available as part of the
+ELK project. Left
+over are only a few additional components, some of which may be migrated
+to ELK sometime in the future as well.
+
 
 Pragmatics
 ----------
