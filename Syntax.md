@@ -412,6 +412,7 @@ scchart IIIRO {
 
 <img src="attachments/31162399/32145429.png" height="400" />
 <img src="attachments/31162399/32145430.png" width="225" />
+
 This is also possible for a complete array.
 
 ``` sct
@@ -458,27 +459,6 @@ Actions
 Action in SCCharts are defined at the beginning of a state after the
 declarations.
 
-### Entry Action
-
-An entry action is executed immediately when its state is entered. If
-the optional trigger is specified the effect(s) will only be executed if
-the trigger condition is true.
-
-### During Action
-
-A during action is executed in each tick its state is active except when
-the state is entered. If an immediate during is used the action is also
-executed in the tick the state is entered. If the optional trigger is
-specified the effect(s) will only be executed if the trigger condition
-is true.
-
-### Exit Action
-
-An entry action is executed when its state is left. Exit actions are
-considered inner behavior and are consequently suppressed if the state
-is strongly aborted. If the optional trigger is specified the effect(s)
-will only be executed if the trigger condition is true.
-
 ``` sct
 scchart Actions {
   input bool trigger
@@ -500,6 +480,29 @@ scchart Actions {
 ```
 
 <img src="attachments/31162399/50823381.png" height="400" />
+
+### Entry Action
+
+An entry action is executed immediately when its state is entered. If
+the optional trigger is specified the effect(s) will only be executed if
+the trigger condition is true.
+
+### During Action
+
+A during action is executed in each tick its state is active except when
+the state is entered. If an immediate during is used the action is also
+executed in the tick the state is entered. If the optional trigger is
+specified the effect(s) will only be executed if the trigger condition
+is true.
+
+### Exit Action
+
+An entry action is executed when its state is left. Exit actions are
+considered inner behavior and are consequently suppressed if the state
+is strongly aborted. If the optional trigger is specified the effect(s)
+will only be executed if the trigger condition is true.
+
+
 
 User Label
 ==========
@@ -602,9 +605,6 @@ History and deferred transitions are not fully supported in 1.0 and may
 result in unexpected behavior when combined. They may not be visualized
 correctly during simulation.
 
-  
-
-  
 
 ``` sct
 scchart Aborts {
@@ -633,6 +633,7 @@ scchart Aborts {
   final state F5
 }
 ```
+<img src="attachments/31162399/57802823.png" width="450" />
 
 ``` sct
 scchart ComplexTransitions {
@@ -663,8 +664,6 @@ scchart ComplexTransitions {
   go to A
 }
 ```
-
-<img src="attachments/31162399/57802823.png" width="450" />
 
 <img src="attachments/31162399/57802827.png" width="450" />
 
