@@ -1,4 +1,4 @@
-https://github.com/kieler/semantics/wiki/_newQuick Start Guide
+Quick Start Guide
 =================
 
 _If you want to run or develop the semantics code base, please follow the [developer Eclipse setup with Oomph](Developer-Eclipse-Setup-with-Oomph)._
