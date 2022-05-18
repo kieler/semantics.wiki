@@ -42,7 +42,7 @@ KIELER App on Mac OS
 
 <table style="border: 2px solid #FEF3BD; background-color:#FFFDF4"><tr><td>
 
-<img src="attachments/9471110/71401547.png" height="100px" style="float:right; margin:0px 25px"/>
+<img src="attachments/broken_kieler.png" height="100px" style="float:right; margin:0px 25px"/>
 
 After downloading KIELER, Mac OS quarantines the application and, for
 some reason, considers the app broken and wants you to move it into the
