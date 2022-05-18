@@ -27,6 +27,20 @@ One of the basic constructs of SCCharts is a simple state. A simple
 state does not have any inner behavior and can be connected via
 transitions to other states.
 
+``` sct
+scchart Simple {
+    
+  initial state A
+  auto go to B 
+  
+  state B
+  delayed go to C 
+  
+  final state C
+}
+```
+<img src="attachments/31162399/32145444.png" width="262" />
+
 ### Initial State
 
 To tell the program where to start, a state can be marked as
@@ -34,8 +48,6 @@ To tell the program where to start, a state can be marked as
 must be marked as initial.
 
 ### Transitions
-
-  
 
 Transitions connect states. There are different kinds of Transitions,
 but we will restrict ourselves to the two basic types for now. (See
@@ -56,53 +68,7 @@ A delayed transition cannot trigger in the instance the parent state is
 entered. If a state is entered, they become *active *in the next tick.
 You can see this in the Simple example. Just write **go to**.
 
-#### Immediate Transitions
 
-Immediate transitions are checked as soon as their parent state is
-entered. Hence, the state can be entered and left within the same tick.
-Use the keyword **immediate** to create an immediate transition
-
-#### Explicit Delay Behavior
-
-UPCOMING
-
-Transitions can be marked as **delayed** or **auto** explicitly. At the
-moment this is identical as not being **immediate**. However, in the
-upcoming 1.1 update, this will play a bigger role, when code generators
-can decide themselves if a transition has to be delayed or not.
-
-### Final State
-
-A state can also be marked as **final**. A final state marks the end of
-a thread. If a final state is reached on root level, the program
-terminates.
-
-``` sct
-scchart Simple {
-    
-  initial state A
-  go to B 
-  
-  state B
-  go to C 
-  
-  state C
-  immediate go to A 
-}
-```
-
-``` sct
-scchart Simple {
-    
-  initial state A
-  auto go to B 
-  
-  state B
-  delayed go to C 
-  
-  final state C
-}
-```
 
 ``` sct
 scchart Transitions {
@@ -117,19 +83,39 @@ scchart Transitions {
 }
 ```
 
-  
-
-  
-
-<img src="attachments/31162399/32145442.png" height="150" />
-
-<img src="attachments/31162399/32145444.png" width="262" />
 
 <img src="attachments/31162399/104660994.png" width="400" />
 
-  
+#### Immediate Transitions
 
+Immediate transitions are checked as soon as their parent state is
+entered. Hence, the state can be entered and left within the same tick.
+Use the keyword **immediate** to create an immediate transition
+
+
+``` sct
+scchart Simple {
+    
+  initial state A
+  go to B 
   
+  state B
+  go to C 
+  
+  state C
+  immediate go to A 
+}
+```
+<img src="attachments/31162399/32145442.png" height="150" />
+
+
+
+### Final State
+
+A state can also be marked as **final**. A final state marks the end of
+a thread. If a final state is reached on root level, the program
+terminates.
+
 
   
 
