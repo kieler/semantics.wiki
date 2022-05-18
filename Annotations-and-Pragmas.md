@@ -22,7 +22,7 @@ Annotation are processed in sequential order.
 <th>Example</th>
 </tr>
 </thead>
-<tbody>
+<tbody style="font-size: 100px;">
 <tr class="odd">
 <td><div class="content-wrapper">
 <pre><code>@diagram[&lt;key&gt;] &lt;value&gt;</code></pre>
