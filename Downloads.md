@@ -1,6 +1,6 @@
 Downloads
 =========
-<img src="attachments/9471056/9765088.png" width="300px"/>
+<img src="attachments/31162395/50823359.png" height="250" />
 
 
 _Get news on new releases by subscribing to the [KIELER mailing list](https://lists.informatik.uni-kiel.de/mailman/listinfo/rt-kieler)._
@@ -67,26 +67,6 @@ xattr -rd com.apple.quarantine ./Kieler.app
 depending on the Mac OS version.
 
 </td></tr></table>
-
-
-
-KEITH
------
-
-[KEITH](https://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/KEITH)
-includes the
-[SCCharts](https://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/SCCharts)
-editor and compiler.  
-
-**Release 0.1.0**
-
-* [KEITH v.0.1.0](https://rtsys.informatik.uni-kiel.de/~kieler/files/release_keith_0.1.0/)
-(2021-07-02).
-
-**Nightly Builds**
-
--   [http://rtsys.informatik.uni-kiel.de/\~kieler/files/nightly/sccharts/keith/](http://rtsys.informatik.uni-kiel.de/%7Ekieler/files/nightly/sccharts/keith/)
-
 
 
 Kieler Compiler Command-Line Interface
