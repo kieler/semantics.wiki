@@ -70,7 +70,7 @@ Commonly Used
 <tbody>
 <tr class="odd">
 <td><pre><code>initiallycollapseregions</code></pre></td>
-<td>Collapses all regions. <strong>Very</strong> helpful for lager models, since it fastens initial diagram rendering.</td>
+<td>Collapses all regions. <strong>Very</strong> helpful for lager models, since it speeds up initial diagram rendering.</td>
 </tr>
 </tbody>
 </table>
