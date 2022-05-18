@@ -7,9 +7,7 @@ The key features of SCCharts are defined by a very small set of elements, the Co
 Conversely, Extended SCCharts contain a rich set of advanced features, such as different abort types, signals, history transitions, etc., all of which can be reduced via semantics preserving model-to-model (M2M) transformations into Core SCCharts. Extended SCCharts features are syntactic sugar because they can be expressed by a combination of Core SCCharts features.
 On the one hand this eases the compilation and makes it more robust because it reduces its complexity. On the other hand, using Extended SCCharts features, a modeler is able to abstract away complexity of his or her SCCharts model which increases robustness and readability of a model. This approach enables a simple yet efficient compilation strategy and aids verification and certification.
 
-[Referenced Publications](#Home-ReferencedPublications)
-
-### Referenced Publications
+## Referenced Publications
 [1] Reinhard von Hanxleden, Björn Duderstadt, Christian Motika, Steven Smyth, Michael Mendler, Joaquín Aguado, Stephen Mercer, and Owen O’Brien. SCCharts: [Sequentially Constructive Statecharts for Safety-Critical Applications](https://rtsys.informatik.uni-kiel.de/~biblio/downloads/papers/pldi14.pdf). In Proc. ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI’14), Edinburgh, UK, June 2014.
 
 [2] Christian Motika, Steven Smyth, and Reinhard von Hanxleden. [Compiling SCCharts — A case-study on interactive model-based compilation](https://rtsys.informatik.uni-kiel.de/~biblio/downloads/papers/isola14.pdf). In Proceedings of the 6th International Symposium on Leveraging Applications of Formal Methods, Verification and Validation (ISoLA 2014) , volume 8802 of LNCS, pages 443–462, Corfu, Greece, October 2014.
