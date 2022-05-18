@@ -1,5 +1,3 @@
-Downloads
-=========
 <img src="attachments/31162395/50823359.png" height="250" />
 
 
