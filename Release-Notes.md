@@ -1,6 +1,5 @@
 # KIELER SCCharts Releases
 ## Version 1.2.x | July 5th, 2021
-**[Download](https://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.2.0/)**
 
 * Built on Eclipse 4.20 "2021-06"
 
@@ -10,9 +9,19 @@ We are happy to provide a new release of the Kiel Integrated Environment for Lay
 You can either download the Rich Client Application (RCA) which is a 
 self-contained application bundled with everything you need to run 
 KIELER SCCharts, or you can install the single KIELER SCCharts features 
-via an update site on top of your own Eclipse installation.</p><ul><li>You'll require a Java Runtime Environment 11+</li><li>Since KIELER 1.1 we only support 64bit architectures</li></ul><p>There
+via an update site on top of your own Eclipse installation.
+
+**Requirements:**
+* A Java Runtime Environment 11+
+* 64 bit Operating System 
+
+There
  is also a command line interface for the KIELER compiler. You can use 
-the executable jar or a platform specific execrable file.</p><h3 id="KIELERSCChartsRelease1.2-Download">Download</h3><div class="table-wrap">
+the executable jar or a platform specific execrable file.
+
+**[RCA Downlad](https://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.2.0/)**
+**[Updatesite](https://rtsys.informatik.uni-kiel.de/~kieler/updatesite/release-semantics-1.2.0/)**
+**[CLI Download](https://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.2.0/cli)**
 
 
 
