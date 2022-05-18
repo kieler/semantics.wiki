@@ -1014,6 +1014,7 @@ scchart hostcode#10 {
     do r = rand() go to init
 }
 ```
+<img src="attachments/31162399/35750189.png" height="250" />
 
 ``` sct
 scchart hostcode#30 {
@@ -1022,7 +1023,7 @@ scchart hostcode#30 {
     initial state init
 }
 ```
-<img src="attachments/31162399/35750189.png" height="250" />
+<img src="attachments/31162399/35750191.png" width="166" />
 
 ``` sct
 scchart hostcode#40 {
@@ -1033,17 +1034,5 @@ scchart hostcode#40 {
 ```
 
 
-<img src="attachments/31162399/35750191.png" width="166" />
 
 
-Xtext Grammar
-=============
-
-**[SCTX Grammar in
-Git](https://git.rtsys.informatik.uni-kiel.de/projects/KIELER/repos/semantics/browse/plugins/de.cau.cs.kieler.sccharts/src/de/cau/cs/kieler/sccharts/text/SCTX.xtext)**,
-which builds upon the following sub-grammars:
-[SCL](https://git.rtsys.informatik.uni-kiel.de/projects/KIELER/repos/semantics/browse/plugins/de.cau.cs.kieler.scl/src/de/cau/cs/kieler/scl/SCL.xtext),
-[KExt](https://git.rtsys.informatik.uni-kiel.de/projects/KIELER/repos/semantics/browse/plugins/de.cau.cs.kieler.kexpressions/src/de/cau/cs/kieler/kexpressions/kext/KExt.xtext),
-[KEffects](https://git.rtsys.informatik.uni-kiel.de/projects/KIELER/repos/semantics/browse/plugins/de.cau.cs.kieler.kexpressions/src/de/cau/cs/kieler/kexpressions/keffects/KEffects.xtext),
-[KExpressions](https://git.rtsys.informatik.uni-kiel.de/projects/KIELER/repos/semantics/browse/plugins/de.cau.cs.kieler.kexpressions/src/de/cau/cs/kieler/kexpressions/KExpressions.xtext),
-[Annotations](https://git.rtsys.informatik.uni-kiel.de/projects/KIELER/repos/semantics/browse/plugins/de.cau.cs.kieler.annotations/src/de/cau/cs/kieler/annotations/Annotations.xtext)
