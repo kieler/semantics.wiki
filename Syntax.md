@@ -184,6 +184,8 @@ scchart tuples {
 }
 ```
 
+<img src="attachments/31162399/32145414.png" height="250" />
+
 To assign only certain values of an array, you can also use the *ignore
 value* placeholder. Consult the expression manual for further
 information.
@@ -197,11 +199,9 @@ scchart tuples {
     do arr = {{arr[0] + 1, _}, _, {arr[2] + 1, _}} go to init
 }
 ```
+<img src="attachments/31162399/32145415.png" width="420" />
 
-This would, for example, result in c code assignments as displayed on
-the right.
-
-<img src="attachments/31162399/32145414.png" height="250" /><img src="attachments/31162399/32145415.png" width="420" />
+This would, for example, result in c code assignments as shown below.
 
 ``` cpp
 void logic(TickData* d) {
