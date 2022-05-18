@@ -1,6 +1,6 @@
 
 <a href="https://github.com/kieler/semantics/wiki/Quick-Start-Guide" rel=""><img src="attachments/31162392/50823355.png" height="100" /></a>
-
+<a href="https://github.com/kieler/semantics/wiki/Downloads" rel=""><img src="attachments/31162392/50823354.png" height="100" /></a>
 # Sequentially Constructive Statecharts (SCCharts)
 
 SCCharts [1] is a visual synchronous language that is designed for specifying safety-critical reactive systems. SCCharts uses a new statechart notation similar to Harel Statecharts [3] and provides deterministic concurrency based on a synchronous model of computation (MoC), without restrictions common to previous synchronous MoCs like the Esterel constructive semantics [2].  Specifically, we lift earlier limitations on sequential accesses to shared variables, by leveraging the sequentially constructive MoC [4]. Thus SCCharts in short are SyncCharts [5] syntax plus Sequentially Constructive semantics.
