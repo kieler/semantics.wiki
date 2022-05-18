@@ -4,133 +4,206 @@ _Most of the documentation is still in our [old wiki](https://rtsys.informatik.u
 
 If you want to run or develop the semantics code base, please follow the [developer Eclipse setup with Oomph](Developer-Eclipse-Setup-with-Oomph).
 
-KIELER: The Kiel Integrated Environment for Layout (Eclipse Rich Client)
-========================================================================
+Quick Start Guide
+=================
 
-The *Kiel Integrated Environment for Layout Eclipse Rich Client*, or
-short *KIELER*, is a research project about enhancing the graphical
-model-based design of complex systems. The basic idea is to consistently
-employ automatic layout in all graphical components of the diagrams
-within the modeling environment. This opens up new possibilities for
-diagram editing, browsing, and dynamic visualizations (e.g.
-for simulation runs). Hence the focus of this project is the
-*pragmatics* of model-based system design, which can improve
-comprehensibility of diagrams, improve development and maintenance time,
-and improve the analysis of dynamic behavior.
+Starting to model SCCharts with the KIELER tool usually includes the
+following steps:
 
-This project is a continuation of the old _KIEL_
-project. The main
-differences are that KIELER aims to integrate a variety of modeling
-languages (not just Statecharts), and that it integrates into the rich
-client platform [Eclipse](http://www.eclipse.org/). It attempts a tight
-integration with the modeling projects of Eclipse (EMF, GMF, Xtext,
-etc.) to bring new modeling approaches to a broad set of modeling
-paradigms and user communities.
+  
 
-KIELER is is developed as open source software, licensed under
-the [Eclipse Public
-License](http://rtsys.informatik.uni-kiel.de/%7Ekieler/epl-v10.html) and
-can thus be [**downloaded and used**](Downloads) free of charge.
-
-Being a research project, there are different people working in
-different areas of the project. The project is basically divided into
-the Layout, Pragmatics, and Semantics, but we also have a bunch of
-demonstrators and even a number of projects useful to end users
-published as part of OpenKieler:
-
-<img src="attachments/328057/9765167.png" alt="KIELER Project Structure" width="60%" style="margin:0px 20%"/>
+-   1 [Installing KIELER](#Home-InstallingKIELER)
+-   2 [Modeling SCCharts](#Home-ModelingSCCharts)
+-   3 [Compiling SCCharts](#Home-CompilingSCCharts)
+-   4 [Simulating SCCharts](#Home-SimulatingSCCharts)
 
 
-(Note: this image is also available as a [PDF
-file](attachments/328057/9765168.pdf) and as the original [SVG
-file](attachments/328057/9765169.svg) and can freely be used in theses
-of our students. If you are not a student at our group but want to use
-this image, feel free to get in touch.)
+<img src="attachments/31162395/50823359.png" height="250" />
 
-Layout
-------
+Installing KIELER
+=================
 
-The layout area provides the foundation for pretty much everything else
-in KIELER. Much effort in the Pragmatics area has gone into freeing the
-user from so-called "enabling steps": things a developer has to do to
-prepare for the model change he actually wants to make. This will
-usually be things like moving nodes around to make space for other
-nodes, taking care of edge routing etc. Good layout algorithms are
-necessary to be able to free the user from tasks like this that don't
-actually contribute anything to the final model.
+[Download](http://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/Downloads#Downloads-SCChartsEditorandCompiler)
+a suitable KIELER version for your operation system.  
+The zip bundles are fully compiled and ready-to-run, they do not need
+any further installation process. Just save and extract them to/at the
+location of your choice and start the KIELER executable.
 
-Our layout infrastructure and algorithms are available under the
-umbrella of the Eclipse Foundation as the [Eclipse Layout Kernel
-(ELK)](http://www.eclipse.org/elk) project.
+When you start the KIELER executable, you probably need to set a (new)
+workspace location of your choice.
 
-Most of the KIELER layout components are now available as part of the
-ELK project. Left
-over are only a few additional components, some of which may be migrated
-to ELK sometime in the future as well.
+<img src="attachments/31162395/50823405.png" width="500" />
 
+If you selected a new workspace location, you will see a welcome screen
+like this:
 
-Pragmatics
-----------
+<img src="attachments/31162395/50823406.png" width="500" />
 
-With the term 'pragmatics' (don't confuse it with 'pragmatism') we
-denote the set of all practical aspects that influences the daily work
-of modelers in the context of [Model-Driven Engineering
-(MDE)](http://www.cs.wustl.edu/~schmidt/GEI.pdf). This comprises the
-creation and modification of models (abstract syntax as in the sense of
-the MVC) as well as the synthesis of diverse views on those models
-tailored to different stakeholders and different purposes.
+Dismiss this "Welcome" tab. After that you'll be all set and KIELER
+should look like this:
 
-Exemplary projects addressing these topics are the KIELER
-Structure-based Editing (KSbasE) and the KIELER Lightweight Diagrams
-(KLighD). The first one aims at providing operations for changing models
-based on its abstract syntax (introduce new elements, modify them in
-some way, connect them, or delete them). The second one targets the
-synthesis of graphical representations of models or model excerpts in a
-lightweight and transient way. This means, representations are
-synthesized on the modeler's demand and dismissed later on without
-saving them on the disk, unless the modeler wants to do that. Both
-techniques are enabled by the ability of automatically arranging diagram
-elements as provided by our layout corner.
+<img src="attachments/31162395/50823407.png" width="500" />
 
-[Learn more about pragmatics](KIELER_Pragmatics)
+In order to prepare modeling, we must create a project. Right-click on
+the *File* entry of the top menu bar, select *New* and click on
+*Project*.
 
-Semantics / SCCharts
---------------------
+<img src="attachments/31162395/50823408.png" width="450" />
 
-We also provide an infrastructure to define execution semantics for a
-meta model. This can be a simulator based on C (see S/SC projects) or
-Ptolemy (see KlePto project). Simulators can easily be integrated using
-the KIELER Execution Manager (KIEM). We also support textual simulations
-(see Esterel and S project). Another recent main contribution are
-SCCharts. To get an overview about all projects concerning semantics in
-KIELER follow the link below.
+Select a *Project* in the *General* folder and click on next, then enter
+a project name, here *Example*, and click on *Finish*.
 
-<img src="attachments/31162392/50823350.png" alt="SCChart" width="60%"/>
+<img src="attachments/31162395/50823410.png" height="250" /><img src="attachments/31162395/50823411.png" height="250" />
 
-[Learn more about semantics](SCCharts)
+Now you have a project where you can create and model your SCCharts.
 
-Discontinued Projects
----------------------
+Modeling SCCharts
+=================
 
-Since this is a research project, we cannot provide support for all
-subprojects forever. Those that are no longer considered in active
-development and future releases are listed on the [discontinued projects](Discontinued-Projects)
-page. We have still some archived documentation for these old
-subprojects:
+To create a new SCChart, you first need to create a new file. Click on
+*File → New → SCChart* in the top menu, similar to creating a new
+project.  
+Select your project (where you want to create the new file) and set a
+file name. The creation dialog will automatically append the .sctx file
+extension. Note that since version 0.13 SCCharts are written in a
+revised syntax with a new file extension.
 
+<img src="attachments/31162395/50823415.png" height="250" />
 
-* Actor Oriented Modeling (KAOM)
-* Advanced Rendering of Model Appearance (KARMA)
-* Editor for Graphs (KEG)
-* Example Management (KEX)
-* Infrastructure for Meta Layout (KIML)
-* JavaScript (KLayJS)
-* Layout Algorithms (KLay)
-* Ptolemy Browser
-* Online Model Browsing (KLighDning)
-* Service-Based Layout in KIELER
-* UML State Machine Simulation/Model Checking with Maude
-* Structure Based Editing (KSBasE)
-* View Management (KIVi)
-* Visualization of Data (KViD)
-* Visual Kompare (KIViK)
+A new editor tab will automatically open and you can start modeling your
+SCCharts.  
+For this example you may copy paste the following code for the ABRO
+SCChart into your editor. You can find further examples and an overview
+about the SCCharts syntax in the sibling pages of this wiki.
+
+``` sct
+scchart ABRO {
+  input bool A, B, R
+  output bool O
+
+  initial state ABO {
+    entry do O = false
+
+    initial state WaitAB {
+      region {
+        initial state wA
+          if A go to dA 
+  
+        final state dA
+      }
+      
+      region {
+        initial state wB
+          if B go to dB
+  
+        final state dB
+      }
+    }
+    do O = true join to done
+
+    state done
+  }
+  if R abort to ABO 
+}
+```
+
+When you press the save button (or ctrl+S / cmd+S) the model is saved
+and the diagram view on the right automatically updates and presents the
+graphical representation of your ABRO SCChart.
+
+<img src="attachments/31162395/50823418.png" width="500" />
+
+The editor provides content assist (Ctrl+Space) to help you find the
+correct keywords or references to state or variables.
+
+Compiling SCCharts
+==================
+
+The KIELER Compiler (KiCo) provides different compilation systems to
+translate SCCharts into source code for different host languages.  
+KiCo is controlled via the Kieler Compiler view.
+
+<img src="attachments/31162395/50823426.png" width="500" />
+
+The combo box in the toolbar of this view allows to select a compilation
+system for the model in the active editor. In the screenshot, the
+*Netlist-based Compilation* into C code is about to be selected.  
+The view itself show a diagram of all the processors in the currently
+selected compilation system. Gray nodes are groups of processors which
+can be expanded by a double click.
+
+The button before the combo box (highlighted by the red arrow in the
+screenshot) **starts the compilation** using the model in the active
+editor and the selected compilation system.  
+The KiCo view updates during compilation and shows all the available
+intermediate results per processor as blue boxes. When the compilation
+is finished the diagram view updates and shows the end result of the
+compilation (in this example the C code).
+
+<img src="attachments/31162395/50823431.png" width="500" />
+
+The intermediate results can be inspected by clicking on the processor
+itself (to select the last one) or by clicking on a blue box. The
+diagram view will display the selected intermediate result.  
+In the screenshot below the *SCG Netlist-based* group is expanded and
+the fist processor in this group, *Dependencies*, is selected.
+Consequently, the diagram view shows a Sequentially Constructive Graph
+(SCG) with dependencies.
+
+<img src="attachments/31162395/50823432.png" width="500" />
+
+Simulating SCCharts
+===================
+
+SCCharts can be simulated to inspect their behavior.
+
+First, we recommend switching to the KIELER Simulation perspective.
+Click on the *Open Perspective* button in the top right corner.
+
+<img src="attachments/31162395/52723756.png" height="150" />
+
+In the then opening dialog, select the *KIELER Model Simulation*
+environment and click open. After this step you can switch directly
+between the two perspectives by clicking on their icon in the top right
+corner.
+
+<img src="attachments/31162395/52723757.png" width="150" />
+
+To start a simulation, click on the *Start Simulation* button in the
+toolbar of the diagram view.
+
+<img src="attachments/31162395/52723760.png" width="250" />
+
+This button will start a new simulation for the model displayed in that
+diagram view.  By default the simulation configuration uses a C code
+backend for compilation. This requires a GCC available in the system's
+PATH. If you are using Windows, you need to install some Unix
+environment (e.g. [MinGW](http://www.mingw.org/) or
+[Cygwin](https://www.cygwin.com/)). If you want to use a Java backend,
+you can switch the simulation configuration by clicking on the small
+black triangle right next to the simulation start button.
+
+When the simulation starts the simulation view will be brought to the
+top, where you can control the steps of the simulation. On the right
+site of the simulation view toolbar, there are buttons to stop (rigth)
+the simulation, perform a single step (middle), and let the simulation
+continuously play (left). The play mode can be selected by the combobox
+to the left. By default the periodic mode is select which, when started,
+performs a step every X milliseconds, which can be adjusted in the field
+to the left.
+
+<img src="attachments/31162395/52723761.png" width="350" />
+
+The table in the body of the view shows the value of each (IO) variable
+in the current tick. You set own values (e.g. inputs) by typing the
+value in the *User Value* field. The value will be send to the model in
+the next tick/step.
+
+The SCCharts simulation is also visualized in the model. States that are
+active in the current tick are highlighted in red. States that were left
+and/or traversed are highlighted in blue. Note that this visualization
+is only an approximation may not represent the actual state of the
+SCChart.
+
+<img src="attachments/31162395/52723762.png" width="350" />
+
