@@ -1,3 +1,0 @@
-# Discontinued Projects
-
-On this site you'll find older projects and plugins listed that are not under active development and no longer supported. They may have been part of earlier releases of KIELER but are not part of the current or future releases. Nevertheless some projects may eventually recover from this state-on-hold and may be continued or taken into consideration for future projects and developments at some point in time. Probably not, though.
