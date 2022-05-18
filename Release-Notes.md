@@ -24,12 +24,12 @@ There is also a command line interface for the KIELER compiler. You can use the 
 
 ### What's new in KIELER SCCharts 1.2?
 
-*     Object Orientation (see [Object Orientation](https://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/Object+Orientation))
-*         Generic Types
-*     Language Server (see [KEITH](https://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/KEITH))
-*     Improvements in KiCo View
-*     Improved diagrams for dataflow models
-*     KiCo Diagrams CLI
+* Object Orientation (see [Object Orientation](https://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/Object+Orientation))
+* Generic Types
+* Language Server (see [KEITH](https://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/KEITH))
+* Improvements in KiCo View
+* Improved diagrams for dataflow models
+* KiCo Diagrams CLI
 
 
 You can either download the Rich Client Application (RCA) which is a self-contained application bundled with everything you need to run KIELER SCCharts, or you can install the single KIELER SCCharts features via an update site on top of your own Eclipse installation.
