@@ -1,6 +1,6 @@
 Downloads
 =========
-<img src="attachments/9471056/9765088.png" width="200px"/>
+<img src="attachments/9471056/9765088.png" width="300px"/>
 
 
 _Get news on new releases by subscribing to the [KIELER mailing list](https://lists.informatik.uni-kiel.de/mailman/listinfo/rt-kieler)._
