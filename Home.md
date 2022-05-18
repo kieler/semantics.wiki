@@ -6,8 +6,6 @@ _If you want to run or develop the semantics code base, please follow the [devel
 Starting to model SCCharts with the KIELER tool usually includes the
 following steps:
 
-  
-
 -   1 [Installing KIELER](#Home-InstallingKIELER)
 -   2 [Modeling SCCharts](#Home-ModelingSCCharts)
 -   3 [Compiling SCCharts](#Home-CompilingSCCharts)
@@ -16,8 +14,8 @@ following steps:
 
 <img src="attachments/31162395/50823359.png" height="250" />
 
-Installing KIELER
-=================
+## Installing KIELER
+
 
 [Download](Downloads)
 a suitable KIELER version for your operating system.  
@@ -53,8 +51,7 @@ a project name, here *Example*, and click on *Finish*.
 
 Now you have a project where you can create and model your SCCharts.
 
-Modeling SCCharts
-=================
+## Modeling SCCharts
 
 To create a new SCChart, you first need to create a new file. Click on
 *File → New → SCChart* in the top menu, similar to creating a new
@@ -112,8 +109,7 @@ graphical representation of your ABRO SCChart.
 The editor provides content assist (Ctrl+Space) to help you find the
 correct keywords or references to state or variables.
 
-Compiling SCCharts
-==================
+## Compiling SCCharts
 
 The KIELER Compiler (KiCo) provides different compilation systems to
 translate SCCharts into source code for different host languages.  
@@ -148,8 +144,7 @@ Consequently, the diagram view shows a Sequentially Constructive Graph
 
 <img src="attachments/31162395/50823432.png" width="500" />
 
-Simulating SCCharts
-===================
+## Simulating SCCharts
 
 SCCharts can be simulated to inspect their behavior.
 
