@@ -1,5 +1,5 @@
 
-<a href="https://github.com/kieler/semantics/wiki/Quick-Start-Guide" rel=""><img src="attachments/31162392/50823355.png" height="150" /></a>
+<a href="https://github.com/kieler/semantics/wiki/Quick-Start-Guide" rel=""><img src="attachments/31162392/50823355.png" height="100" /></a>
 
 # Sequentially Constructive Statecharts (SCCharts)
 
