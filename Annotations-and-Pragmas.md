@@ -40,13 +40,7 @@ Annotation are processed in sequential order.
 </tr>
 <tr class="even">
 <td>&lt;key&gt;</td>
-<td>The name of the synthesis option.  
-
-The given name is evaluated case-insensitive  
-
-and whitespace-ignoring. The options are searched  
-
-for the first matching <strong>prefix</strong>.</td>
+<td>The name of the synthesis option. The given name is evaluated case-insensitive and whitespace-ignoring. The options are searched for the first matching <strong>prefix</strong>.</td>
 </tr>
 <tr class="odd">
 <td>&lt;value&gt;</td>
@@ -118,17 +112,11 @@ scchart Testing {
 </tr>
 <tr class="even">
 <td>&lt;key&gt;</td>
-<td>The ID of the layout option. 
-
-The options are searched for the first 
-
-matching <strong>postfix</strong>.</td>
+<td>The ID of the layout option. The options are searched for the first matching <strong>postfix</strong>.</td>
 </tr>
 <tr class="odd">
 <td>&lt;value&gt;</td>
-<td><p>The value type depends on the option type. 
-
-The value is parsed case-sensitive.</p></td>
+<td><p>The value type depends on the option type. The value is parsed case-sensitive.</p></td>
 </tr>
 </tbody>
 </table>
