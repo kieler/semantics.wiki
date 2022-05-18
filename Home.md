@@ -20,7 +20,7 @@ Installing KIELER
 =================
 
 [Download](Downloads)
-a suitable KIELER version for your operation system.  
+a suitable KIELER version for your operating system.  
 The zip bundles are fully compiled and ready-to-run, they do not need
 any further installation process. Just save and extract them to/at the
 location of your choice and start the KIELER executable.
