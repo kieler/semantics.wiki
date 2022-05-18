@@ -43,7 +43,6 @@ KIELER App on Mac OS
 
 <img src="attachments/9471110/56852574.png" alt="KIELER App on Mac OS" height="200px" style="float:right; margin:0px 25px"/>
 
-
 <table style="border: 2px solid #FEF3BD; background-color:#FFFDF4"><tr><td>
 
 <img src="attachments/9471110/71401547.png" height="100px" style="float:right; margin:0px 25px"/>
