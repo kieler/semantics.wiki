@@ -194,3 +194,7 @@ is only an approximation may not represent the actual state of the
 SCChart.
 
 <img src="attachments/31162395/52723762.png" width="350" />
+
+# Next Steps
+
+Please refer to the [Syntax](Syntax) section for illustrated examples of all SCCharts and KIELER modeling features.
