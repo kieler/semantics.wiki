@@ -742,6 +742,15 @@ interface. You can read more about variable bindings in the next
 paragraph. Also, the content assist will help you with your bindings and
 inform you about missing bindings.
 
+
+**Example warnings from the content assist:**
+
+<img src="attachments/31162399/35750053.png" height="82" />
+
+<img src="attachments/31162399/35750054.png" height="52" />
+
+<img src="attachments/31162399/35750052.png" height="36" />
+
 ### Details about Bindings
 
 There are three different kinds of bindings: explicit bindings, order
@@ -792,20 +801,6 @@ content assist will help you with this issue.
 > SCCharts. In fact, we recommend to deactivate the Xtext nature for
 > SCCharts projects.
 
-
-**  
-**
-
-**Example warnings from the content assist:**
-
-**  
-**
-
-<img src="attachments/31162399/35750053.png" height="82" />
-
-<img src="attachments/31162399/35750054.png" height="52" />
-
-<img src="attachments/31162399/35750052.png" height="36" />
 
 Dataflow
 ========
