@@ -1,11 +1,7 @@
-Welcome to the KIELER Semantics wiki!
-
-_Most of the documentation is still in our [old wiki](https://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/Home)._
-
-If you want to run or develop the semantics code base, please follow the [developer Eclipse setup with Oomph](Developer-Eclipse-Setup-with-Oomph).
-
 Quick Start Guide
 =================
+
+_If you want to run or develop the semantics code base, please follow the [developer Eclipse setup with Oomph](Developer-Eclipse-Setup-with-Oomph)._
 
 Starting to model SCCharts with the KIELER tool usually includes the
 following steps:
@@ -23,7 +19,7 @@ following steps:
 Installing KIELER
 =================
 
-[Download](http://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/Downloads#Downloads-SCChartsEditorandCompiler)
+[Download](Downloads)
 a suitable KIELER version for your operation system.  
 The zip bundles are fully compiled and ready-to-run, they do not need
 any further installation process. Just save and extract them to/at the
