@@ -9,8 +9,12 @@
 
 ***
 
+Quick Overview
+==============
 
-  
+Here you can see an SCCharts graphical notation overview.
+
+<img src="attachments/31162399/57802851.png" width="1200" />
 
 SCCharts Statemachine
 =====================
@@ -684,6 +688,7 @@ scchart Beep {
     if second do beep = false go to A 
 }
 ```
+<img src="attachments/31162399/35750050.png" width="400" />
 
 If you want to use another SCChart inside your model, you must first
 include it with an *import* statement. For example, if you want to
@@ -726,8 +731,9 @@ scchart Root {
   final state S
 }
 ```
+<img src="attachments/31162399/35750051.png" width="550" />
 
-The keyword **is **indicates that R is a reference. When you are
+The keyword **is** indicates that R is a reference. When you are
 referencing, you have to bind the interface of the referenced SCChart
 model to variables of the actual on. You must do this in the parentheses
 after the referenced state. In the example second is bound to second,
@@ -780,17 +786,12 @@ if you are using terminations, you must make sure that the referenced
 SCChart terminates. Otherwise, the transition will never trigger. The
 content assist will help you with this issue.
 
-### Legacy
+**Legacy**
 
-You do not need to activate the Xtext nature as in previous versions of
-SCCharts. In fact, we recommend to deactivate the Xtext nature for
-SCCharts projects.
+> You do not need to activate the Xtext nature as in previous versions of
+> SCCharts. In fact, we recommend to deactivate the Xtext nature for
+> SCCharts projects.
 
-<img src="attachments/31162399/35750050.png" width="400" />
-
-<img src="attachments/31162399/35750051.png" width="550" />
-
-  
 
 **  
 **
@@ -1045,16 +1046,6 @@ scchart hostcode#40 {
 
   
 
-Quick Overview
-==============
-
-Here you can see an SCCharts graphical notation overview.
-
-  
-
-  
-
-<img src="attachments/31162399/57802851.png" width="1200" />
 
 Xtext Grammar
 =============
