@@ -1,11 +1,8 @@
 Welcome to the KIELER Semantics wiki!
 
-Most of the documentation is still in our [old wiki](https://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/Home).
+_Most of the documentation is still in our [old wiki](https://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/Home)._
 
 If you want to run or develop the semantics code base, please follow the [developer Eclipse setup with Oomph](Developer-Eclipse-Setup-with-Oomph).
-
-Overview
-========
 
 KIELER: The Kiel Integrated Environment for Layout (Eclipse Rich Client)
 ========================================================================
@@ -21,8 +18,8 @@ for simulation runs). Hence the focus of this project is the
 comprehensibility of diagrams, improve development and maintenance time,
 and improve the analysis of dynamic behavior.
 
-This project is a continuation of [the old KIEL
-project](http://www.informatik.uni-kiel.de/rtsys/kieler/kiel/). The main
+This project is a continuation of the old _KIEL_
+project. The main
 differences are that KIELER aims to integrate a variety of modeling
 languages (not just Statecharts), and that it integrates into the rich
 client platform [Eclipse](http://www.eclipse.org/). It attempts a tight
@@ -66,7 +63,11 @@ Our layout infrastructure and algorithms are available under the
 umbrella of the Eclipse Foundation as the [Eclipse Layout Kernel
 (ELK)](http://www.eclipse.org/elk) project.
 
-[Learn more about layout](Eclipse_Layout_Kernel_ELK_)
+Most of the KIELER layout components are now available as part of the
+ELK project. Left
+over are only a few additional components, some of which may be migrated
+to ELK sometime in the future as well.
+
 
 Pragmatics
 ----------
