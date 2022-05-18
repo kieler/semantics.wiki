@@ -936,8 +936,6 @@ scchart df#1000 {
   O = A2.out
 }
 ```
-
-
 <img src="attachments/31162399/35750179.png" height="250" />
 
 Hostcode
@@ -986,23 +984,23 @@ generation.
 
 ------------------------------------------------------------------------
 
-C Example
+**C Example files**
 
 -   [sum-struct.sctx](attachments/31162399/99090463.sctx)
 -   [sum-struct.h](attachments/31162399/99090462.h)
 -   [sum-struct.c](attachments/31162399/99090461.c)
 
-Related Synatx
+**Related Synatx**
 
-There are pragmas that allow to include host code snippets, such as
-includes and imports, in the generated code (**\#hostcode**). As well as
-ways to include header files or libraries in the simulation process to
-enable linking and execution of the SCCharts program (**\#resource**).
-See: [Annotations and Pragmas](Annotations_and_Pragmas)
+> There are pragmas that allow to include host code snippets, such as
+> includes and imports, in the generated code (**\#hostcode**). As well as
+> ways to include header files or libraries in the simulation process to
+> enable linking and execution of the SCCharts program (**\#resource**).
+> See: [Annotations and Pragmas](Annotations_and_Pragmas)
 
-Due to the introduction of object-orientation in SCCharts, there is also
-support for host classes and structs. See: [Object
-Orientation](Object_Orientation)
+> Due to the introduction of object-orientation in SCCharts, there is also
+> support for host classes and structs. See: [Object
+> Orientation](Object_Orientation)
 
 ``` sct
 scchart hostcode#10 {
@@ -1024,6 +1022,7 @@ scchart hostcode#30 {
     initial state init
 }
 ```
+<img src="attachments/31162399/35750189.png" height="250" />
 
 ``` sct
 scchart hostcode#40 {
@@ -1033,15 +1032,8 @@ scchart hostcode#40 {
 }
 ```
 
-<img src="attachments/31162399/35750189.png" height="250" />
 
 <img src="attachments/31162399/35750191.png" width="166" />
-
-  
-
-  
-
-  
 
 
 Xtext Grammar
