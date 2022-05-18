@@ -852,10 +852,12 @@ with a negated input.
 Even if df\#0007 was not annotated, you can archive the same result if
 you annotate the `ref` declaration in df\#1000.:
 
-``` sct
-  @figure "and2AN.kgt" 
-  ref df#0008 A, A2
-```
+ 
+>   @figure "and2AN.kgt" 
+>   ref df#0008 A, A2
+
+
+
 
 ``` sct
 scchart df#0007 {
@@ -866,6 +868,8 @@ scchart df#0007 {
   out = in1 + in2
 }
 ```
+<img src="attachments/31162399/35750175.png" width="256" />
+
 
 ``` sct
 import "DF-0002"
@@ -881,6 +885,8 @@ scchart df#0461 {
   O4 = A.O || A2.O || A3.O 
 }
 ```
+<img src="attachments/31162399/35750176.png" width="300" />
+
 
 ``` sct
 import "DF-0000"
@@ -895,6 +901,8 @@ scchart df#0521 {
   O = A.O
 }
 ```
+<img src="attachments/31162399/35750177.png" height="250" />
+
 
 ``` sct
 import "DF-0006"
@@ -911,6 +919,7 @@ scchart df#0603 {
   O = A2.O
 }
 ```
+<img src="attachments/31162399/35750178.png" width="300" />
 
 ``` sct
 import "DF-0007"
@@ -928,13 +937,6 @@ scchart df#1000 {
 }
 ```
 
-<img src="attachments/31162399/35750175.png" width="256" />
-
-<img src="attachments/31162399/35750176.png" width="300" />
-
-<img src="attachments/31162399/35750177.png" height="250" />
-
-<img src="attachments/31162399/35750178.png" width="300" />
 
 <img src="attachments/31162399/35750179.png" height="250" />
 
