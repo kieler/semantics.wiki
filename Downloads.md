@@ -1,9 +1,9 @@
 Downloads
 =========
-<img src="attachments/9471056/9765088.png" width="400px" style="float:right; margin:0px 25px"/>
+<img src="attachments/9471056/9765088.png" width="200px"/>
 
-Get news on new releases by subscribing to the [KIELER mailing
-list](https://lists.informatik.uni-kiel.de/mailman/listinfo/rt-kieler).
+
+_Get news on new releases by subscribing to the [KIELER mailing list](https://lists.informatik.uni-kiel.de/mailman/listinfo/rt-kieler)._
 
 All download packages available on this page are subject to the [Eclipse
 Public License
