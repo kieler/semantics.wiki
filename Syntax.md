@@ -125,7 +125,26 @@ Declarations & Variables
 Each scope (for now just the SCChart) can have a list of declarations.
 The SCChart code on the right gives an example. A declaration starts
 with the type, followed by a list of variable identifier. Each variables
-can be initialized with a specific value. 
+can be initialized with a specific value.
+
+``` sct
+scchart Variables {
+  input bool second
+  output bool beep
+  int i, j, k
+  int arr[10]
+  bool alarm = false
+  const bool ON = 1
+  extern "rObj" rail  
+  
+  initial state A
+  go to B
+  
+  state B
+}
+```
+
+<img src="attachments/31162399/32145448.png" width="200" />
 
 ### Types
 
@@ -150,27 +169,6 @@ an array.
 Declarations can be marked as constant, meaning that each occurrence is
 then replaced by the initialization because the variable is not allowed
 to be changed.
-
-``` sct
-scchart Variables {
-  input bool second
-  output bool beep
-  int i, j, k
-  int arr[10]
-  bool alarm = false
-  const bool ON = 1
-  extern "rObj" rail  
-  
-  initial state A
-  go to B
-  
-  state B
-}
-```
-
-  
-
-<img src="attachments/31162399/32145448.png" width="200" />
 
 ### Vectors
 
