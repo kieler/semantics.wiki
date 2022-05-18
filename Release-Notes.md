@@ -19,9 +19,9 @@ There
  is also a command line interface for the KIELER compiler. You can use 
 the executable jar or a platform specific execrable file.
 
-**[RCA Downlad](https://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.2.0/)**
-**[Updatesite](https://rtsys.informatik.uni-kiel.de/~kieler/updatesite/release-semantics-1.2.0/)**
-**[CLI Download](https://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.2.0/cli)**
+* **[RCA Downlad](https://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.2.0/)**
+* **[CLI Download](https://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.2.0/cli)**
+* **[Updatesite](https://rtsys.informatik.uni-kiel.de/~kieler/updatesite/release-semantics-1.2.0/)**
 
 
 
