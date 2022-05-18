@@ -308,15 +308,6 @@ scchart Root {
 
 <img src="attachments/31162399/32145421.png" width="700" />
 
-  
-
-  
-
-  
-
-  
-
-  
 
 Hierarchy & Concurrency
 =======================
@@ -356,6 +347,7 @@ scchart superstates {
   final state done
 }
 ```
+<img src="attachments/31162399/35750184.png" width="320" />
 
 ``` sct
 scchart concurrencies {
@@ -384,7 +376,7 @@ scchart concurrencies {
 }
 ```
 
-<img src="attachments/31162399/35750184.png" width="320" />
+
 
 <img src="attachments/31162399/35750185.png" width="360" />
 
@@ -418,6 +410,8 @@ scchart IIIRO {
 }
 ```
 
+<img src="attachments/31162399/32145429.png" height="400" />
+<img src="attachments/31162399/32145430.png" width="225" />
 This is also possible for a complete array.
 
 ``` sct
@@ -446,11 +440,8 @@ scchart IIIRO {
 }
 ```
 
-<img src="attachments/31162399/32145429.png" height="400" /><img src="attachments/31162399/32145430.png" width="225" />
-
-  
-
-<img src="attachments/31162399/32145431.png" width="275" /><img src="attachments/31162399/32145432.png" width="350" />
+<img src="attachments/31162399/32145431.png" width="275" />
+<img src="attachments/31162399/32145432.png" width="350" />
 
 ### Complex Final States
 
