@@ -29,14 +29,6 @@ and
 The Visual Studio Code Marketplace contains a different version of the
 klighd-vscode extension, please do not use that version for now, as the
 extensions linked here contain some not-yet-released features and fixes.
-The files may be updated here in the future to accompany new
-features/fixes until we release a working version.
-
-  
-
-  
-
-  
 
 Using the VS Code extensions
 ============================
@@ -101,7 +93,6 @@ simulation title menu (C) allow to export or import the trace as well
 allow to show the simulation visualization (\*.kviz) in an external
 browser.
 
-  
 
 All infos, warnings, and errors that occur during compilation or
 simulation are logged to the corresponding KIELER output channels (K).
@@ -111,29 +102,30 @@ opened in the screenshot, and the bookmark view (J), which allows to
 jump to specific viewports in the diagram that were saved earlier, allow
 to further configure the shown diagram.
 
-  
 
 ![](attachments/110854357/115081226.png)
 
 Modeling SCCharts
 -----------------
 
-See 2. [Modeling SCCharts](https://github.com/kieler/semantics/wiki/Quick-Start-Guide#modeling-sccharts)
+See [Modeling SCCharts](https://github.com/kieler/semantics/wiki/Quick-Start-Guide#modeling-sccharts)
 for details.
 
 Known Problems
 --------------
 
-Problem: The exported SVG does have incorrect font sizes.
+**Problem**: The exported SVG does have incorrect font sizes.
 
-Solution: Your SVG viewer does not support embedded fonts. Install the
+**Solution**: Your SVG viewer does not support embedded fonts. Install the
 fonts Overpass and Overpass-Mono fonts from
 [here](https://overpassfont.org/). Exporting your SVG via inkscape
 should not run into this problem.
 
-Problem: The trace file is not saved.
+***
 
-Solution: The extension of the trace file has to be **.ktrace**
+**Problem**: The trace file is not saved.
+
+**Solution**: The extension of the trace file has to be **.ktrace**
 otherwise it does not work (might be fixed soon).
 
 An SCChart has to be saved as an **.sctx** file to be recognized as an
