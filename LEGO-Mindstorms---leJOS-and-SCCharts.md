@@ -10,7 +10,7 @@ Several open-source, third-party replacements for the offical Lego
 firmware have been developed. These support many well known programming
 languages, such as Java, C/C++, Python, Lua, etc. In the following we
 will use KIELER SCCharts to program Mindstorms running the Lego Java
-Operating System ([leJOS](http://www.lejos.org/)). Therefore we will
+Operating System ([leJOS](https://lejos.sourceforge.io/)). Therefore we will
 first install leJOS NXJ and flash its firmware. Afterwards we will
 create a simple SCCharts project in KIELER that we will compile and
 deploy to the NXT brick.
