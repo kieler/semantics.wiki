@@ -10,10 +10,10 @@ compilation and simulation support.
 The language server provided by keith-vscode is consumed by
 klighd-vscode to also work as a diagram server.
 
-1. [Downloads](#VSCodeextensions-Downloads)
-2. [Using the VS Code extensions](#VSCodeextensions-UsingtheVSCodeextensions)
-3. [Modeling SCCharts](#VSCodeextensions-ModelingSCCharts)
-4. [Known Problems](#VSCodeextensions-KnownProblems)
+1. [Downloads](https://github.com/kieler/semantics/wiki/VSCodeextensions-Downloads)
+2. [Using the VS Code extensions](https://github.com/kieler/semantics/wiki/VSCodeextensions-UsingtheVSCodeextensions)
+3. [Modeling SCCharts](https://github.com/kieler/semantics/wiki/VSCodeextensions-ModelingSCCharts)
+4. [Known Problems](https://github.com/kieler/semantics/wiki/VSCodeextensions-KnownProblems)
 
 Downloads
 =========
@@ -118,8 +118,7 @@ to further configure the shown diagram.
 Modeling SCCharts
 -----------------
 
-See [Quick Start
-Guide\#ModelingSCCharts](Quick-Start-Guide_31162395.html#QuickStartGuide-ModelingSCCharts)
+See 2. [Modeling SCCharts](https://github.com/kieler/semantics/wiki/Quick-Start-Guide#modeling-sccharts)
 for details.
 
 Known Problems
