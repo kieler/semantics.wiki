@@ -5,9 +5,9 @@ Annotations
 The textual SCCharts language supports several annotations to influence
 the visual representation of the model. Annotations are processed in sequential order.
 
-* [@diagram[\<key\>] \<value\>](https://github.com/kieler/semantics/wiki/Syntax:-Annotations-and-Pragmas#diagramkey-value)
-* [@layout[\<key\>] \<value\>](https://github.com/kieler/semantics/wiki/Syntax:-Annotations-and-Pragmas#layoutkey-value)
-* [@@HVLayout, @VHLayout](https://github.com/kieler/semantics/wiki/Syntax:-Annotations-and-Pragmas#hvlayout-vhlayout)
+* [@diagram](https://github.com/kieler/semantics/wiki/Syntax:-Annotations-and-Pragmas#diagramkey-value)
+* [@layout](https://github.com/kieler/semantics/wiki/Syntax:-Annotations-and-Pragmas#layoutkey-value)
+* [@HVLayout, @VHLayout](https://github.com/kieler/semantics/wiki/Syntax:-Annotations-and-Pragmas#hvlayout-vhlayout)
 * [@collapse, @expand](https://github.com/kieler/semantics/wiki/Syntax:-Annotations-and-Pragmas#collapse-expand)
 * [@hide](https://github.com/kieler/semantics/wiki/Syntax:-Annotations-and-Pragmas#hide)
 
