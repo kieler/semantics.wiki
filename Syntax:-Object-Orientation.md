@@ -42,7 +42,6 @@ scchart MotorWithButton
   }
 }
 ```
-<img src="attachments/65667658/71401560.png" width="400" />
 
 ```
 scchart MotorBehavior {
