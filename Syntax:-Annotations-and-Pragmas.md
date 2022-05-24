@@ -137,6 +137,125 @@ scchart Testing {
 </tbody>
 </table>
 
+## `@HVLayout`, `@VHLayout`
+
+
+<table>
+<thead>
+<tr>
+<th>Usage</th>
+<th>Description</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+**Location:** scchart, state, region
+
+</td>
+<td>
+Defines the order of the alternating layout directions.
+
+The annotation can be mixed and nested in the SCChart and will only affect succeeding hierarchy levels.
+
+The default is an implicit HVLayout starting at the top level state.
+
+</td>
+<td>
+
+```
+@VHLayout
+scchart Testing {
+  initial state A
+    go to B;
+  final state B;
+}
+```
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## `@collapse`, `@expand`
+
+
+<table>
+<thead>
+<tr>
+<th>Usage</th>
+<th>Description</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+**Location:** region</td>
+<td>
+The annotated region will be initially collapse or expanded.
+</td>
+<td>
+
+```
+scchart Testing {
+  @collapse  
+  region {
+    initial state A
+      go to B;
+    final state B;
+  }
+}
+```
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## `@hide`
+
+
+<table>
+<thead>
+<tr>
+<th>Usage</th>
+<th>Description</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+**Location:** scchart, state, region, transition
+</td>
+<td>
+The annotated element will be excluded from the diagram.
+
+Transitions with a hidden source or target state will be hidden as well.
+
+</td>
+<td>
+
+```
+scchart Testing {
+  initial state A
+    go to B;
+  @hide
+  final state B;
+}
+```
+
+</td>
+</tr>
+</tbody>
+</table>
+
+
 Pragmas
 =======
 
