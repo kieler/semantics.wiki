@@ -268,8 +268,6 @@ Pragmas are annotations that are valid for the whole file in contrast to
 annotations that are valid for semantic model elements. They are placed
 in front of an .sctx.
 
-Example
-
 **Example**
 
 ``` sct
@@ -300,14 +298,12 @@ scchart Testing {
 <p>#hostcode-[c | c-header | java] &lt;code&gt;</p></td>
 <td><div class="content-wrapper">
 <p>Allows hostcode additions that are placed at the beginning of the generated code file. The exact handling may depend on the used code generator.</p>
-<p>NEW IN 1.1<br />
 There are also language specific variants that will only affect the specific code generation, e.g. #hostcode-java.</p>
 </div></td>
 </tr>
 <tr class="odd">
 <td>#code.naming</td>
 <td><div class="content-wrapper">
-<p>NEW IN 1.1</p>
 <p>Configures the code generation to use different names for generated functions.</p>
 <p><em>#code.naming &lt;TICK_FUNCTION_NAME&gt;, &lt;RESET_FUNCTION_NAME&gt;, &lt;LOGIC_FUNCTION_NAME&gt;, &lt;TICKDATA_STRUCT_NAME&gt;</em><br />
 Sets the name for the four functions. All four parameters must be present.</p>
@@ -319,7 +315,6 @@ Code generation will use default function names but will prefix/suffix these nam
 <tr class="even">
 <td>#resource &lt;file |  directory&gt;</td>
 <td><div class="content-wrapper">
-<p>NEW IN 1.1</p>
 <p>The given resources (single files or directories) will be copied to the generated code folder (usually <em>kieler-gen</em>). Since this is the working directory for the compilation KIELER these files can be included via hostcode integration.<br />
 If the compilation contains any down-stream compiler invocation (e.g. gcc) all given files and all files in given directories that match the usual source code file extension (e.g. *.c) will be included in the compilation and compile into an executable with the generated code.</p>
 <p>All non-absolute paths will be resolved relative to the model file.</p>
@@ -341,7 +336,6 @@ scchart Testing {
 <tr class="odd">
 <td>#HideImportedSCCharts</td>
 <td><div class="content-wrapper">
-<p>NEW IN 1.1</p>
 <p>This will hide all SCCharts that are imported from other files in the diagram, if the 'All SCCharts' synthesis option is activated.</p>
 </div></td>
 </tr>
