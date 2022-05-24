@@ -21,9 +21,9 @@ the visual representation of the model. Annotations are processed in sequential 
 <tr>
 <td>
 
-**Location:** sccharts
+**Location:** scchart
 
-**&lt;key&gt;**: The name of the synthesis option. The given name is evaluated case-insensitive and whitespace-ignoring. The options are searched for the first matching prefix.
+**&lt;key&gt;**: The name of the synthesis option. The given name is evaluated case-insensitive and whitespace-ignoring. The options are searched for the first matching **prefix**.
 
 **&lt;value&gt;**: The value type depends on the option type:
 
@@ -37,8 +37,8 @@ The available synthesis options for a diagram are displayed in the sidebar of th
 The values from the sidebar will be ignored if a corresponding annotation is present.  
 <br><br>
 
-**Commonly Used**: `initiallycollapseregions`
-* Collapses all regions. **Very** helpful for lager models, since it fastens initial diagram rendering.
+**Commonly Used**: 
+* `initiallycollapseregions`: Collapses all regions. **Very** helpful for lager models, since it fastens initial diagram rendering.
 
 
 </td>
@@ -50,6 +50,85 @@ scchart Testing {
   initial state A
   --> B;
   final state B;
+}
+```
+
+</td>
+</tr>
+</tbody>
+</table>
+
+## `@layout[<key>] <value>`
+
+<table>
+<thead>
+<tr>
+<th>Usage</th>
+<th>Description</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+**Location:** scchart, state, region, transition
+
+**&lt;key&gt;**: The ID of the layout option. The options are searched for the first matching **postfix**.
+
+**&lt;value&gt;**: The value type depends on the option type. The value is parsed case-sensitive.
+</td>
+<td>
+Sets the layout property identified by <key> to the given value on the annotated element.
+
+The available layout options are documented [here](https://www.eclipse.org/elk/reference/options.html).
+
+Layout options will only affect the annotated element and no underlying hierarchy levels.
+
+If a layout direction is specified with this annotation it overrides the layout direction set by HV-/VH-Layout in any parent element for this element.
+
+Special case: If the direction is set on the scchart element (top level) it overrides the default alternating layout.
+
+The layout option is identified by matching a postfix. Hence the key direction matches both org.eclipse.elk.direction and org.eclipse.elk.layered.priority.direction.
+If none or multiple options match a warning is displayed.  
+<br>
+
+**Commonly Used**:
+
+* `elk.direction`: Layout direction
+* `elk.priority`: Influences the order of regions
+
+
+
+
+</td>
+<td>
+
+```
+scchart Testing {
+    @layout[algorithm] org.eclipse.elk.graphviz.circo
+    region:
+    initial final state A
+    --> B;
+    state B
+    --> C;
+    state C
+    --> A;
+}
+```
+
+```
+scchart Testing {
+    @layout[elk.direction] UP
+    region "up":
+    initial state A
+    --> B;
+    final state B;
+    @layout[elk.direction] LEFT
+    region "left":
+    initial state A
+    --> B;
+    final state B;
 }
 ```
 
