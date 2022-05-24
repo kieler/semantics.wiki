@@ -7,6 +7,12 @@ the visual representation of the model.
 
 Annotation are processed in sequential order.
 
+## <code>@diagram[&lt;key&gt;] &lt;value&gt;</code>
+
+|<code>@diagram[&lt;key&gt;] &lt;value&gt;</code>|
+|------------------------------------------------|
+||
+
 <table>
 <colgroup>
 <col style="width: 17%" />
