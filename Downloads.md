@@ -93,24 +93,6 @@ independent executable jar archive.
 **`kico --help`** will print usage information.
 
 
-Ptolemy Browser
----------------
-<img src="attachments/9471069/9765093.png" height="250px" style="float:right; margin:0px 25px"/>
-
-The KIELER Ptolemy Browser is a special light-weight stand-alone
-distribution of our Ptolemy Browser feature. Simply download the version
-appropriate to your platform and start browsing!
-
-
-**Release**
-
-KIELER Ptolemy Browser v. 2016-02. [Download from
-here!](http://rtsys.informatik.uni-kiel.de/~kieler/files/release_pragmatics_2016-02/ptolemybrowser/)
-
-**Nightly Builds**
-
--   [http://rtsys.informatik.uni-kiel.de/\~kieler/files/nightly/ptolemybrowser/](http://rtsys.informatik.uni-kiel.de/%7Ekieler/files/nightly/ptolemybrowser/)
-
 
 Eclipse Update Sites
 ====================
