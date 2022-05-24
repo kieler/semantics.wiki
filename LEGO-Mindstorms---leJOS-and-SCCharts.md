@@ -52,8 +52,7 @@ the PATH.
 You can switch your currently used java version via **sudo
 update-alternatives --config java**
 
-You can find a guide to install leJOS and all dependencies here:
-[https://wiki.ubuntuusers.de/LeJOS\_f%C3%BCr\_Lego\_NXT/.](https://wiki.ubuntuusers.de/LeJOS_f%C3%BCr_Lego_NXT/)
+Install leJOS and all dependencies.
 You need to add the LEJOS\_NXT\_JAVA\_HOME environment variable (which
 should point to your java 8 installation).
 
