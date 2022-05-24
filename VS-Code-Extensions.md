@@ -69,9 +69,9 @@ compilation chain. The result of the selected compilation is shown the
 the diagram view (G). All different compilation snapshots can be seen in
 the KIELER Compiler tree-view (A) in the KIELER view container.
 
-Note that you can compile with a simulation system, e.g. Netlist-based
-Simulation (C). The result can be simulated by clicking the play button
-in the diagram view.
+> Note that you can compile with a simulation system, e.g. Netlist-based
+> Simulation (C). The result can be simulated by clicking the play button
+> in the diagram view.
 
 The current model in the current editor can be simulated by entering
 *Simulate current model with...* in the command palette (F1).
