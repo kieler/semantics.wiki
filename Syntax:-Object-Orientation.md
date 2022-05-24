@@ -41,7 +41,10 @@ scchart MotorWithButton
     region is super.HandleMotor
   }
 }
+```
+<img src="attachments/65667658/71401560.png" width="400" />
 
+```
 scchart MotorBehavior {
   output int motorRotation
   
@@ -56,8 +59,10 @@ scchart MotorBehavior {
       abort to Increment
   }
 }
-<img src="attachments/65667658/71401560.png" width="400" />
+```
+<img src="attachments/65667658/71401561.png" width="400" />
 
+```
 scchart ButtonBehavior {
   input float buttonPosition
   
@@ -77,7 +82,7 @@ scchart ButtonBehavior {
   }
 }
 ```
-<img src="attachments/65667658/71401561.png" width="400" />
+<img src="attachments/65667658/71401566.png" width="400" />
 
 Classes
 =======
