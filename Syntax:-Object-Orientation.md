@@ -244,8 +244,7 @@ the compiler. You can annotate method declarations with **@inline** to
 advice the compiler to inline this method.  
 The priority-based approach will always inline all method calls.  
 You can influence the default handling of methods in a compilation
-system by setting the respective compiler properties (see
-[MethodProcessor](https://git.rtsys.informatik.uni-kiel.de/projects/KIELER/repos/semantics/browse/plugins/de.cau.cs.kieler.scg/src/de/cau/cs/kieler/scg/processors/MethodProcessor.xtend))
+system by setting the respective compiler properties.
 
 ``` sct
 scchart ForLoop {
@@ -310,11 +309,6 @@ scchart CodeEffects {
 
 <img src="attachments/65667658/71401625.png" height="250" />
 
-Generics
---------
-
-COMING SOON
-
 Host Classes
 ------------
 
@@ -323,7 +317,7 @@ integration. Using the **host** keyword, the class will be treated as a
 host code type. The declaration allows to mimic the objects API with
 fields and methods by defining members. These members do not affect the
 code generation since the host class will be used directly from the host
-languages. However, in the SCChart itself this allows proper oo access
+languages. However, in the SCChart itself this allows proper OO access
 to the host object.
 
 Host classes can be augmented by Scheduling Directives that will affect
@@ -347,8 +341,8 @@ C Example
 
   
 
-*\#resource* includes external files in the compilation and simulation
-of SCCharts.
+> *\#resource* includes external files in the compilation and simulation
+> of SCCharts.
 
 ``` sct
 #resource "Counter.java"
@@ -373,6 +367,29 @@ scchart HostCounterApplication {
   }
 }
 ```
+> *\#hostcode* allows the insertion of host code above the generated code.
+
+``` sct
+#hostcode "import java.util.List;"
+#hostcode "import java.util.LinkedList;"
+
+scchart UsingJavaList {
+
+  output string info = "[]"
+  int size = 99
+  
+  host class "List<Integer>" {
+    private schedule {commuting, commuting} order
+    bool add(int v) schedule order 0
+    int size() schedule order 1 
+    string toString() schedule order 1
+  } list = `new LinkedList()`
+  
+  during do list.add(size); list.add(size + 1)
+  during do size = list.size()
+  during do info = list.toString()
+}
+```
 
 ``` java
 class Counter {
@@ -390,38 +407,13 @@ class Counter {
 }
 ```
 
-  
 
-  
 
-*\#hostcode* allows to insert host code above the generated code.
-
-``` sct
-#hostcode "import java.util.List;"
-#hostcode "import java.util.LinkedList;"
-
-scchart UsingJavaList {
-
-  output string info = "[]"
-  int size = 99
-  
-  host class "List<Integer>" {
-    private schedule {commuting, commuting} order
-    bool add(int v) schedule order 0
-    int size() schedule order 1 
-    string toString() schedule order 1
-  } list = `new LinkedList()`
-  
-  during do list.add(size); list.add(size + 1)
-  during do size = list.size()
-  during do info = list.toString()
-}
-```
 
 Enums
 -----
 
-UPCOMING 1.3 (NIGHTLY)
+_UPCOMING 1.3 (NIGHTLY)_
 
 Even if enumerations are not a part of object orientation, they are
 added to SCCharts using the same object principle and notation.
@@ -461,6 +453,7 @@ scchart SimpleEnum {
   final state C
 }
 ```
+<img src="attachments/65667658/104661017.png" width="400" />
 
 ``` sct
 scchart SimpleEnum {
@@ -480,6 +473,7 @@ scchart EnumDecl {
   enum Bit { ZERO, ONE }
 }
 ```
+<img src="attachments/65667658/104661018.png" width="500" />
 
 ``` sct
 #hostcode-java-inner "enum Bit {ZERO,ONE}"
@@ -501,9 +495,9 @@ scchart HostEnum {
 }
 ```
 
-<img src="attachments/65667658/104661017.png" width="400" />
 
-<img src="attachments/65667658/104661018.png" width="500" />
+
+
 
 <img src="attachments/65667658/104661019.png" width="400" />
 
