@@ -1,6 +1,6 @@
 > Note that this page refers to the new textual SCCharts syntax
 > (SCT**X**). See [Converting Legacy Models
-> (sct)](Converting_Legacy_Models_sct_) on how to convert legacy files.
+> (sct)](https://github.com/kieler/semantics/wiki/Converting-Legacy-Models-(sct)) on how to convert legacy files.
 
 > For a detailed description of the basic concept and semantics of
 > SCCharts please consult [Sections 3.1 & 3.2 in the dissertation of
