@@ -1,4 +1,5 @@
 > Related Publications:
+>
 > **[Towards Object-Oriented Modeling in
 > SCCharts](https://rtsys.informatik.uni-kiel.de/~biblio/downloads/papers/fdl19.pdf)**.
 > Alexander Schulz-Rosengarten and Steven Smyth and Michael Mendler. In
@@ -213,8 +214,6 @@ scchart Counter {
   method int getValue() { return counter }
 }
 ```
-
-<img src="attachments/65667658/71401615.png" width="300" />
 
   
 
