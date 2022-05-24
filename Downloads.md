@@ -97,30 +97,6 @@ independent executable jar archive.
 Eclipse Update Sites
 ====================
 
-Pragmatics Update Site
-----------------------
-<img src="attachments/9471082/9765170.png" width="300px" style="float:right; margin:0px 25px"/>
-
-Install the KIELER features into your own Eclipse installation.
-
-**Release**
-
--   Always up-to-date update site: [Compound Update
-    Site](http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/)
--   Release-specific update site: [Pragmatics v. 2021-06 Update
-    Site](http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/release_pragmatics_2021-06/)
--   [Zipped update
-    site](https://rtsys.informatik.uni-kiel.de/~kieler/updatesite/release_pragmatics_2021-06/zipped/pragmatics-release-2021-06.zip)
-
-**Nightly Build**
-
--   [Pragmatics Nightly Build Update
-    Site](http://rtsys.informatik.uni-kiel.de/%7Ekieler/updatesite/nightly/pragmatics/)
--   [Zipped update
-    site](http://rtsys.informatik.uni-kiel.de/%7Ekieler/updatesite/nightly/pragmatics/zipped/pragmatics-nightly.zip)
-
-
-
 Semantics Update Site
 ---------------------
 <img src="attachments/9471108/9765171.png" width="300px" style="float:right; margin:0px 25px"/>
@@ -140,57 +116,6 @@ installation.
 Our composite updatesite also provides always the latest release.
 
 -   <http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/>
-
-
-OpenKieler Update Site
-----------------------
-<img src="attachments/9471786/9765172.png" width="300px" style="float:right; margin:0px 25px"/>
-
-Install the [OpenKieler](https://github.com/OpenKieler) features into
-your own Eclipse 4.3 installation. OpenKieler only has a nightly build
-that is usually based on the latest Pragmatics release.
-
-**Nightly Build**
-
--    <http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/nightly-openkieler/>
-
-
-
-Source Code
-===========
-
-Clone our [Git Repositories on
-Stash](http://git.rtsys.informatik.uni-kiel.de/projects/KIELER) for
-direct source code access.
-
-Licenses
-========
-
-KIELER software is made available under the [Eclipse Public
-License](http://rtsys.informatik.uni-kiel.de/%7Ekieler/epl-v10.html),
-except for some integrated third-party components. KIELER can be used
-independently from OGDF, Libavoid, and Ptolemy, but depends on the
-Google Guava library.
-
--   The [OGDF](http://www.ogdf.net/) library is a collection of powerful
-    layout algorithms.  
-    [GNU General Public
-    License](http://rtsys.informatik.uni-kiel.de/%7Ekieler/gpl-3.0.html)
--   The [Adaptagrams](http://www.adaptagrams.org/) project of the Monash
-    University.  
-    [GNU Lesser General Public
-    License](http://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)
--   The [Google Code](http://code.google.com/) libraries provide utility
-    classes used throughout KIELER.  
-    [Apache License](http://www.apache.org/licenses/LICENSE-2.0)
--   [Ptolemy II](http://ptolemy.eecs.berkeley.edu/) is used as a
-    simulation engine and for importing Ptolemy models.  
-    [Berkeley Software Distribution
-    License](http://ptolemy.eecs.berkeley.edu/ptIIcopyright.htm)
--   The [FreeHEP](http://java.freehep.org/) library allows us to export
-    vector graphics.  
-    [GNU Lesser General Public
-    License](http://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)
 
 Requirements
 ============
