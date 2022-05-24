@@ -34,7 +34,8 @@ the visual representation of the model. Annotations are processed in sequential 
 <td>
 Sets the synthesis option identified by <key> to the given value.
 The available synthesis options for a diagram are displayed in the sidebar of the diagram view.
-The values from the sidebar will be ignored if a corresponding annotation is present.
+The values from the sidebar will be ignored if a corresponding annotation is present.  
+<br><br>
 
 **Commonly Used**: `initiallycollapseregions`
 * Collapses all regions. **Very** helpful for lager models, since it fastens initial diagram rendering.
