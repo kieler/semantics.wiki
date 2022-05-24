@@ -1,0 +1,33 @@
+title Starting a Simulation
+
+actor User
+note over User:files:\n- Sim_A\n- B.sct
+User->SimulationUtil:startSimulation(...)
+SimulationUtil->*SimulationContext:new()
+SimulationUtil->SimulationContext:addExecutable(Sim_A)
+SimulationUtil->SimulationContext:compileForSimulation(B.sct)
+SimulationContext->SimulationContext:addExecutable(Sim_B)
+SimulationUtil->SimulationContext:start()
+
+SimulationContext->*SimulationManager:new()
+note over SimulationContext:Default setup for two executables:\nsimulate model A, rediret A to B,\nsimulate model B, redirect B to A
+SimulationContext->*ExecutableSimulator1:new()
+SimulationContext->*RedirectHandler1:new()
+SimulationContext->*ExecutableSimulator2:new()
+SimulationContext->*RedirectHandler2:new()
+SimulationContext->SimulationManager:addAction("write", exeHandlerA)
+SimulationContext->SimulationManager:addAction("write", redirectAtoB)
+SimulationContext->SimulationManager:addAction("write", exeHandlerB)
+SimulationContext->SimulationManager:addAction("write", redirectBtoA)
+
+SimulationContext->SimulationManager:initialize()
+SimulationManager->ExecutableSimulator1:initialize()
+SimulationManager->RedirectHandler1:initialize()
+SimulationManager->ExecutableSimulator2:initialize()
+SimulationManager->RedirectHandler2:initialize()
+
+User->SimulationManager:stepMacroTick()
+SimulationManager->ExecutableSimulator1:write()
+SimulationManager->RedirectHandler1:write()
+SimulationManager->ExecutableSimulator2:write()
+SimulationManager->RedirectHandler2:write()
