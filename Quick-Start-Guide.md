@@ -4,9 +4,9 @@ Starting to model SCCharts with the KIELER tool usually includes the
 following steps:
 
 1. [Installing KIELER](https://github.com/kieler/semantics/wiki/Quick-Start-Guide#installing-kieler)
-2. [Modeling SCCharts](https://github.com/kieler/semantics/wiki/Quick-Start-Guide#ModelingSCCharts)
-3. [Compiling SCCharts](https://github.com/kieler/semantics/wiki/Quick-Start-Guide#CompilingSCCharts)
-4. [Simulating SCCharts](https://github.com/kieler/semantics/wiki/Quick-Start-Guide#SimulatingSCCharts)
+2. [Modeling SCCharts](https://github.com/kieler/semantics/wiki/Quick-Start-Guide#modeling-sccharts)
+3. [Compiling SCCharts](https://github.com/kieler/semantics/wiki/Quick-Start-Guide#Compiling-SCCharts)
+4. [Simulating SCCharts](https://github.com/kieler/semantics/wiki/Quick-Start-Guide#Simulating-SCCharts)
 
 
 <img src="attachments/31162395/50823359.png" height="250" />
