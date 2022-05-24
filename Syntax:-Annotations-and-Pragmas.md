@@ -5,7 +5,7 @@ Annotations
 The textual SCCharts language supports several annotations to influence
 the visual representation of the model. Annotations are processed in sequential order.
 
-[@diagram[\<key\>] \<value\>](#Syntax:-AnnotationsandPragmas-diagramkey-value)
+[@diagram[\<key\>] \<value\>](https://github.com/kieler/semantics/wiki/Syntax:-Annotations-and-Pragmas#diagramkey-value)
 
 ## `@diagram[<key>] <value>`
 
