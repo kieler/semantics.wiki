@@ -4,32 +4,32 @@ scope, you can simply write down your equations.
 
 On the right you see several examples and their synthesized diagrams.
 
-#### Equations (df\#0007)
+## Equations (df\#0007)
 
 You can use all expressions in the kexpressions language. This includes
 standard operations such as arithmetics and binary/logical logic. A full
 set of operations can be found at the end of this page (in the future).
 
-#### References (df\#0461)
+## References (df\#0461)
 
 Just as before, you can declare references to other SCCharts. As before,
 use the **ref** keyword in your declaration section. Each variable
 represents an instance. Inputs and outputs are separated by a dot (.).
 Same wires are merged automatically in the diagram.
 
-#### Input/Output Loops (df\#0521)
+## Input/Output Loops (df\#0521)
 
 Of course you can model loops in your wiring. However, depending on the
 consecutive compilation/scheduling the program may or may not be
 executable/schedulable.
 
-#### Tuples (df\#0603)
+## Tuples (df\#0603)
 
 You can use the aforementioned tuple syntax to assign all/some inputs at
 once. Hence, it is possible to construct complex models with only a few
 lines of code.
 
-#### Skins (df\#1000, df\#1100)
+## Skins (df\#1000, df\#1100)
 
 You can use customized skins instead of the standard referenced SCCharts
 actor diagram. Since we are using Klighd, you have to specify your actor
