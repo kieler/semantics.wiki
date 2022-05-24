@@ -3,11 +3,11 @@ Annotations
 ===========
 
 The textual SCCharts language supports several annotations to influence
-the visual representation of the model.
+the visual representation of the model. Annotations are processed in sequential order.
 
-Annotation are processed in sequential order.
+[@diagram[\<key\>] \<value\>](#Syntax:-AnnotationsandPragmas-diagramkey-value)
 
-## <code>@diagram[&lt;key&gt;] &lt;value&gt;</code>
+## `@diagram[<key>] <value>`
 
 |<code>@diagram[&lt;key&gt;] &lt;value&gt;</code>|
 |------------------------------------------------|
@@ -382,3 +382,6 @@ scchart Testing {
 </tr>
 </tbody>
 </table>
+
+
+## Test Heading
