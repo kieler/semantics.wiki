@@ -10,10 +10,10 @@ compilation and simulation support.
 The language server provided by keith-vscode is consumed by
 klighd-vscode to also work as a diagram server.
 
-1. [Downloads](https://github.com/kieler/semantics/wiki/VSCodeextensions-Downloads)
-2. [Using the VS Code extensions](https://github.com/kieler/semantics/wiki/VSCodeextensions-UsingtheVSCodeextensions)
-3. [Modeling SCCharts](https://github.com/kieler/semantics/wiki/VSCodeextensions-ModelingSCCharts)
-4. [Known Problems](https://github.com/kieler/semantics/wiki/VSCodeextensions-KnownProblems)
+1. [Downloads](https://github.com/kieler/semantics/wiki/VS-Code-Extensions#downloads)
+2. [Using the VS Code extensions](https://github.com/kieler/semantics/wiki/VS-Code-Extensions#using-the-vs-code-extensions)
+3. [Modeling SCCharts](https://github.com/kieler/semantics/wiki/VS-Code-Extensions#modeling-sccharts)
+4. [Known Problems](https://github.com/kieler/semantics/wiki/VS-Code-Extensions#known-problems)
 
 Downloads
 =========
