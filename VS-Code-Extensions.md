@@ -22,6 +22,8 @@ VS Code extensions: For now, you can find the extensions to manually
 install into VS Code
 [here](https://rtsys.informatik.uni-kiel.de/~kieler/files/kieler_vscode/prerelease_0.0.3/)
 or as direct links:
+
+
 [klighd-vscode.vsix](https://rtsys.informatik.uni-kiel.de/~kieler/files/kieler_vscode/prerelease_0.0.3/klighd-vscode.vsix)
 and
 [keith-vscode.vsix](https://rtsys.informatik.uni-kiel.de/~kieler/files/kieler_vscode/prerelease_0.0.3/keith-vscode.vsix)
@@ -51,7 +53,7 @@ and selecting KIELER or by *View\>Open View...\>KIELER* via the menu.
 
 The current model in the current editor can be compiled by entering
 *Compile current model with...* in the command palette (F1 or ctrl+shift
-+ p). Alternatively, this command can be accessed by clicking on the
+\+ p). Alternatively, this command can be accessed by clicking on the
 compile icon (E) in the editor title menu (file with cogs on the top
 right of the active editor).
 
