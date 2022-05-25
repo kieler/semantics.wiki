@@ -334,12 +334,8 @@ C Example
 
 -   **[counter.c](attachments/65667658/99090439.c)**
 -   **[counter.h](attachments/65667658/99090440.h)**
--   **[counter-application-c.sctx](attachments/65667658/99090441.sctx)  
-    **
+-   **[counter-application-c.sctx](attachments/65667658/99090441.sctx)**
 
-  
-
-  
 
 > *\#resource* includes external files in the compilation and simulation
 > of SCCharts.
