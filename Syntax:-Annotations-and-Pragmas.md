@@ -111,7 +111,8 @@ If none or multiple options match a warning is displayed.
 
 ```
 scchart Testing {
-    @layout[algorithm] org.eclipse.elk.graphviz.circo
+    @layout[algorithm]
+          org.eclipse.elk.graphviz.circo
     region:
     initial final state A
     --> B;
