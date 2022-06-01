@@ -26,3 +26,7 @@
 * [Automated Tests and Benchmarks](https://github.com/kieler/semantics/wiki/Test-and-Benchmark-Framework)
 * [Release Notes](https://github.com/kieler/semantics/wiki/Release-Notes)
 * [Legacy .sct Models](https://github.com/kieler/semantics/wiki/Converting-Legacy-Models-(sct))
+
+***
+<a href="https://github.com/kieler/semantics/wiki/Downloads" rel=""><img src="attachments/31162392/50823354.png" height="20" /></a>
+<a href="https://github.com/kieler/semantics/wiki/Quick-Start-Guide" rel=""><img src="attachments/31162392/50823355.png" height="20" /></a>
