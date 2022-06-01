@@ -1,37 +1,5 @@
-Naming and Metadata
-===================
+Developers who want to add a new package, plugin or feature to KIELER are expected to follow some naming conventions:
 
-So you want to add a new package, plugin or feature to KIELER, eh? Well,
-then there's some stuff you should know. First, there's some general
-remarks applying to all kinds of stuff. Then, there's more details
-specific to certain kinds of stuff.
-
-**Content**
-
--   [General Advice](#NamingandMetadata-GeneralAdvice)
-    -   [Naming Conventions](#NamingandMetadata-NamingConventions)
--   [Packages and Namespaces](#NamingandMetadata-PackagesandNamespaces)
-    -   [Naming Conventions](#NamingandMetadata-NamingConventions.1)
--   [Plug-In Projects](#NamingandMetadata-Plug-InProjects)
-    -   [Naming Conventions](#NamingandMetadata-NamingConventions.2)
-    -   [Project Settings](#NamingandMetadata-ProjectSettings)
-    -   [Version Numbering](#NamingandMetadata-VersionNumbering)
-    -   [Metadata](#NamingandMetadata-Metadata)
-    -   [Metadata for Extension
-        Points](#NamingandMetadata-MetadataforExtensionPoints)
-    -   [Automatic Build
-        Integration](#NamingandMetadata-AutomaticBuildIntegration)
--   [Features](#NamingandMetadata-Features)
-    -   [Naming Conventions](#NamingandMetadata-NamingConventions.3)
-    -   [Version Numbering](#NamingandMetadata-VersionNumbering.1)
-    -   [Metadata](#NamingandMetadata-Metadata.1)
-    -   [Source Features](#NamingandMetadata-SourceFeatures)
-
-General Advice
-==============
-
-These remarks apply to all, packages, namespaces, plug-in projects, and
-features.
 
 Naming Conventions
 ------------------
