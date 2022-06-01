@@ -14,6 +14,9 @@
 * [Hostcode embeddings](https://github.com/kieler/semantics/wiki/Syntax:-Hostcode)
 * [Object Orientation in SCC](https://github.com/kieler/semantics/wiki/Syntax:-Object-Orientation)
 
+* [LEGO Mindstorms](https://github.com/kieler/semantics/wiki/LEGO-Mindstorms---leJOS-and-SCCharts)
+* [leJOS](https://github.com/kieler/semantics/wiki/Syntax:-leJOS)
+
 # For KIELER Developers:
 
 * [What are SCCharts?](home)
