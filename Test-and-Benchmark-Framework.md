@@ -33,7 +33,10 @@ detection and categorization but you can add any other property.
 
 |Key|ValueType|Default|Combination|Description|Example|
 |---|---------|-------|-----------|-----------|-------|
-|ignore|Bool|True|Override|Ignored model files / directories will not be included in the automatic testing process|`ignore = false`
+|ignore|Bool|True|Override|Ignored model files / directories will not be included in the automatic testing process|`ignore=false`|
+|confidential|Bool|False|Override|If set the test / benchmarks should not publish any information about the content or meta-data of the model.|`confidential=true`|
+|modelFileExtension|Comma-separated list of strings|Empty|Override|A list of file name suffixes (file extensions) to identify model files|`modelFileExtension=sct`|
+|traceFileExtension|Comma-separated list of strings|Empty|Override|A list of file name suffixes (file extensions) to identify test trace files.|`traceFileExtension=eso, .trace`|
 
 
 
