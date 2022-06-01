@@ -21,7 +21,7 @@ to grammar limitations and platform-dependency this older features is
 considered deprecated. You should really use external references. 
 
 Nevertheless, you can still use this feature by using the **extern**
-keyword directly inside the expression (e.g. r = extern gettimeofday())
+keyword directly inside the expression (e.g. `r = extern gettimeofday()`)
 without declaring the call beforehand. 
 
 The dependency analysis will consider parameters.
@@ -53,11 +53,11 @@ generation.
 > includes and imports, in the generated code (**\#hostcode**). As well as
 > ways to include header files or libraries in the simulation process to
 > enable linking and execution of the SCCharts program (**\#resource**).
-> See: [Annotations and Pragmas](Annotations_and_Pragmas)
+> See: [Annotations and Pragmas](https://github.com/kieler/semantics/wiki/Syntax:-Annotations-and-Pragmas)
 
 > Due to the introduction of object-orientation in SCCharts, there is also
 > support for host classes and structs. See: [Object
-> Orientation](Object_Orientation)
+> Orientation](https://github.com/kieler/semantics/wiki/Syntax:-Object-Orientation)
 
 ``` sct
 scchart hostcode#10 {
