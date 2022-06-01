@@ -40,7 +40,7 @@ the Eclipse configuration:
     core projects, particularly `kieler.core` and `kieler.core.ui`.
 -   When creating new plug-ins, we have special conventions to be
     adhered to, summarized on the [Naming and
-    Metadata](Naming_and_Metadata) page.
+    Metadata](Development:-Naming-and-Metadata) page.
 
 Exception Handling
 ------------------
