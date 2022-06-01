@@ -6,13 +6,13 @@
 * [KIELER Installation](downloads)
 * [VS Code Integration](vs-code-extensions)
 
-# Working with KIELER:
+# Syntax references:
 
 * [Basic Syntax](Syntax)
-* [Annotations and Pragmas](syntax-annotations-and-pragmas)
-* [Dataflow regions](Syntax:-Dataflow)
-* [Hostcode embeddings](Syntax:-Hostcode)
-* [Object Orientation in SCC](Syntax:-Object-Orientation)
+* [Annotations and Pragmas](https://github.com/kieler/semantics/wiki/Syntax:-Annotations-and-Pragmas)
+* [Dataflow regions](https://github.com/kieler/semantics/wiki/Syntax:-Dataflow)
+* [Hostcode embeddings](https://github.com/kieler/semantics/wiki/Syntax:-Hostcode)
+* [Object Orientation in SCC](https://github.com/kieler/semantics/wiki/Syntax:-Object-Orientation)
 
 # For KIELER Developers:
 
