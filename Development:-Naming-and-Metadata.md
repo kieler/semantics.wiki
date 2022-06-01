@@ -9,8 +9,8 @@ conventions](http://www.oracle.com/technetwork/java/codeconventions-135099.html)
 Package names should begin with de.cau.cs.kieler, following Oracle's naming
 conventions.
 
-Plug-In Naming Conventions
-------------------
+# Plug-Ins
+
 
 When a project consists of several plug-ins, all of them should share
 the same prefix. For example, all KIML plug-ins start with
@@ -37,8 +37,8 @@ Project Settings
             *files from packages* from the *Exclude from checking...*
             list and add the packages to it.
 
-Version Numbering
------------------
+## Version Numbering
+
 
 See the [Eclipse guidelines on version
 numbering](http://wiki.eclipse.org/index.php/Version_Numbering) for
@@ -49,8 +49,8 @@ Append the string `.qualifier` to all version numbers to avoid problems
 with the build system. (if that part is omitted, the build system won't
 realize that it has to build the project)
 
-Metadata
---------
+## Metadata
+
 
 In the plug-in manifest editor, be sure to follow these settings:
 
@@ -103,8 +103,8 @@ In the plug-in manifest editor, be sure to follow these settings:
         -   Include files that you explicitly want to be present in the
             source project
 
-Metadata for Extension Points
------------------------------
+# Metadata for Extension Points
+
 
 -   plugin.xml (*Extension Points*tab)
     -   ID and name of schema file shall be equal, starting with a lower
@@ -147,8 +147,8 @@ Metadata for Extension Points
             top-level elements into it, set their *Max Occurrences* to
             *Unbounded*
 
-Automatic Build Integration
----------------------------
+# Automatic Build Integration
+
 
 -   New plugin  
     -   New plugins need a `pom.xml` in the plugin's root folder
@@ -181,8 +181,6 @@ Automatic Build Integration
     -   If your plugin uses xtend, tell maven to run the xtend compiler
         in `pom.xml`
 
-         Quelle erweitern
-
         ``` html/xml
           <build>
             <sourceDirectory>src</sourceDirectory>
@@ -211,8 +209,8 @@ Automatic Build Integration
         feature with the corresponding source-bundles must be created
 
 
-Feature Naming Conventions
-------------------
+# Feature Naming Conventions
+
 
 If `<name>` is the name of a feature's base plug-in, then the feature
 project and its directory are named `<name>.feature`, and the feature is
@@ -225,8 +223,8 @@ assigned the ID `<name>.feature`. For example, the plug-in
 The version numbering conventions for plug-ins apply to features as
 well.
 
-Metadata
---------
+# Feature Metadata
+
 
 -   Project name: same as project folder, use the feature ID with
     .feature as suffix
@@ -246,7 +244,7 @@ Metadata
 
     -   Copyright Notice:
 
-            Copyright 2010 by Real-Time and Embedded Systems Group, Department
+            Copyright 2020 by Real-Time and Embedded Systems Group, Department
             of Computer Science, Christian-Albrecht University of Kiel
 
     -   License Agreement:
