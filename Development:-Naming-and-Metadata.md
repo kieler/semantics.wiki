@@ -1,31 +1,15 @@
-Developers who want to add a new package, plugin or feature to KIELER are expected to follow some naming conventions:
+Developers who want to add a new package, plugin or feature to KIELER are expected to follow certain naming and annotation guidelines.
 
-
-Naming Conventions
-------------------
-
-Follow the [Eclipse naming
-conventions](http://wiki.eclipse.org/index.php/Naming_Conventions);
-basically, projects are named after their base packages, who in turn
-should follow [Oracle's naming
+In general, follow the [Eclipse naming
+conventions](http://wiki.eclipse.org/index.php/Naming_Conventions).
+Projects are named after their base packages, which in turn
+adhere to [Oracle's naming
 conventions](http://www.oracle.com/technetwork/java/codeconventions-135099.html).
 
-Packages and Namespaces
-=======================
-
-Naming Conventions
-------------------
-
-Packages and namespaces may use the university internal
-domain: <http://kieler.cs.cau.de>. In fact, that domain forwards to the
-KIELER project website, although it is not the official domain. Package
-names should begin with de.cau.cs.kieler, following Oracle's naming
+Package names should begin with de.cau.cs.kieler, following Oracle's naming
 conventions.
 
-Plug-In Projects
-================
-
-Naming Conventions
+Plug-In Naming Conventions
 ------------------
 
 When a project consists of several plug-ins, all of them should share
@@ -61,7 +45,7 @@ numbering](http://wiki.eclipse.org/index.php/Version_Numbering) for
 general advice on choosing version numbers for projects. All our
 projects start with version 0.1.0, which is increased after each new
 release where the project content or its dependencies have changes.
-Append the string .qualifierto all version numbers to avoid problems
+Append the string `.qualifier` to all version numbers to avoid problems
 with the build system. (if that part is omitted, the build system won't
 realize that it has to build the project)
 
@@ -148,7 +132,7 @@ Metadata for Extension Points
         -   Copyright:
 
             ``` java
-            Copyright 2010 by<br>
+            Copyright 2020 by<br>
             &nbsp;+ Christian-Albrechts-University of Kiel<br>
             &nbsp;&nbsp;&nbsp;+ Department of Computer Science<br>
             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ Real-Time and Embedded Systems Group<br>
@@ -169,7 +153,7 @@ Automatic Build Integration
 -   New plugin  
     -   New plugins need a `pom.xml` in the plugin's root folder
 
-        **plugin pom.xml**  Quelle erweitern
+        **plugin pom.xml**
 
         ``` html/xml
          <?xml version="1.0" encoding="UTF-8"?>
@@ -226,22 +210,17 @@ Automatic Build Integration
     -   Additionally if sources are to be distributed a separate source
         feature with the corresponding source-bundles must be created
 
-Features
-========
 
-Naming Conventions
+Feature Naming Conventions
 ------------------
 
-If \<name\> is the name of a feature's base plug-in, then the feature
-project and its directory are named \<name\>.feature, and the feature is
-assigned the ID \<name\>.feature. For example, the plug-in
-de.cau.cs.kieler.core is contained in the feature
-de.cau.cs.kieler.core.feature, and this feature is located in the
-feature project de.cau.cs.kieler.core.feature in the directory
-features/de.cau.cs.kieler.core.feature.
-
-Version Numbering
------------------
+If `<name>` is the name of a feature's base plug-in, then the feature
+project and its directory are named `<name>.feature`, and the feature is
+assigned the ID `<name>.feature`. For example, the plug-in
+`de.cau.cs.kieler.core` is contained in the feature
+`de.cau.cs.kieler.core.feature`, and this feature is located in the
+`feature project de.cau.cs.kieler.core.feature` in the directory
+`features/de.cau.cs.kieler.core.feature`.
 
 The version numbering conventions for plug-ins apply to features as
 well.
@@ -252,7 +231,7 @@ Metadata
 -   Project name: same as project folder, use the feature ID with
     .feature as suffix
 -   feature.xml (*Overview* tab)
-    -   ID: start with de.cau.cs.kieler as prefix, use .feature as
+    -   ID: start with `de.cau.cs.kieler` as prefix, use `.feature` as
         suffix
     -   Version: 0.1.0.qualifier, increase with each release according
         to changes in one of the contained plugins
@@ -268,7 +247,7 @@ Metadata
     -   Copyright Notice:
 
             Copyright 2010 by Real-Time and Embedded Systems Group, Department
-            of Computer Science, Christian-Albrechts-University of Kiel
+            of Computer Science, Christian-Albrecht University of Kiel
 
     -   License Agreement:
         enter <http://www.eclipse.org/legal/epl-v10.html> as URL and
@@ -279,7 +258,7 @@ Metadata
         plugins contained in your feature
 -   feature.xml (*Dependencies* tab)
     -   Add other KIELER features that contain plugins that are needed
-        by your plugins, e.g. de.cau.cs.kieler.core.feature feature
+        by your plugins, e.g. `de.cau.cs.kieler.core.feature` feature
     -   Add single plugins if you do not want to depend on a whole
         feature, use *Compute* to automatically compute these plugins
         and remove duplicate entries
@@ -290,6 +269,6 @@ Metadata
     -   Include feature.xml in binary build
 
     -   Manually add the following line to build.properties, replace
-        \<feature\>by the suffix of your feature ID
+        `<feature>` by the suffix of your feature ID
 
-            generate.feature@de.cau.cs.kieler.<feature>.source = de.cau.cs.kieler.<feature>
+            `generate.feature@de.cau.cs.kieler.<feature>.source = de.cau.cs.kieler.<feature>`
