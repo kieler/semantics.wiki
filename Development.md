@@ -223,6 +223,7 @@ this repository must be defined in the configuration. First, make sure
 to checkout the KIELER models repository located
 [here](https://git.informatik.uni-kiel.de/ag-rtsys/kieler/models-private).
 > Please note that this repo is private and you need to ask for permission to clone it.
+
 Afterwards, in the "Run Configurations" menu, choose the tab
 "Environment" and click on "New...". Add an environment variable with
 the name "models\_repository" and the path to the checked out models
