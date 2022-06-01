@@ -1,5 +1,6 @@
-# Resources for new developers
+# Get started with KIELER:
 
+* [What are SCCharts?](home)
 * [Quick Start Guide](quick-start-guide)
 * [Syntax Overview](syntax)
 * [KIELER Installation](downloads)
