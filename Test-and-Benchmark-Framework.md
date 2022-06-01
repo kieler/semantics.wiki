@@ -37,6 +37,9 @@ detection and categorization but you can add any other property.
 |confidential|Bool|False|Override|If set the test / benchmarks should not publish any information about the content or meta-data of the model.|`confidential=true`|
 |modelFileExtension|Comma-separated list of strings|Empty|Override|A list of file name suffixes (file extensions) to identify model files|`modelFileExtension=sct`|
 |traceFileExtension|Comma-separated list of strings|Empty|Override|A list of file name suffixes (file extensions) to identify test trace files.|`traceFileExtension=eso, .trace`|
+|modelProperties|Comma-separated list of strings|Empty|Combined|A list of model specific categories that should be assigned to the model. The categories are handled as a set where is property file in the hierarchy can add or remove (using `!`) new tags.|`modelProperties=tiny-model, !broken`|
+|_Other Properties_|String|Empty|Override|Any user-specific property.|`complexity=9001`|
+|~~resourceSetID~~ **_DEPRECATED_**|String|Empty|Not propagated|A global unique identifier which will cause the associated model files to be loaded into one resource set which allows resolving cross references between models files.|`resourceSetID = my-unique-id`|
 
 
 
