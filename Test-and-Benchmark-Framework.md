@@ -12,7 +12,7 @@ Executing these test requires a local checkout of the repository. The
 path to the repository must be added to the following environment
 variable when executing the tests: `models_repository=path/to/models/repository`
 
-It is also possible to specificy multiple repositories, using the
+It is also possible to specifiy multiple repositories, using the
 following notation: `models_repository=[path1, path2]`
 
 Models Repository
@@ -43,7 +43,7 @@ detection and categorization but you can add any other property.
 
 
 
-Note that ignore is true by default, that means you have to set it
+Note that `ignore` is set to `true` by default, which means that it must be set to `false`
 explicitly to include new files/folders in the automatic testing
 process.
 
