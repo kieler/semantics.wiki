@@ -123,8 +123,7 @@ deprecated setup file.
 #### Solution
 
 The easiest way to get an up-to-date version and configuration of your
-eclipse development environment, is to create a new installation using
-the [Getting Eclipse](Getting_Eclipse) guide. Simply commit and push
+eclipse development environment, is to create a new installation using [the guide above](Developer-Eclipse-Setup-with-Oomph). Simply commit and push
 your changes of your current working branch, set up a new installation
 following the current guide. Checkout your branch and adapt to the new
 target platform if necessary.
