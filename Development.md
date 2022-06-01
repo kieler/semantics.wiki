@@ -35,18 +35,9 @@ the Eclipse configuration:
 
 -   When contributing to the KIELER user interface, be sure to respect
     the [Eclipse User Interface
-    Guidelines](http://wiki.eclipse.org/User_Interface_Guidelines). By
-    the way, *Hallway Usability Testing* is a great way to make sure
-    users understand the UI you're designing. Just draw a sketch of your
-    dialog design on a piece of paper, visit a few offices and ask
-    people what they think of your design, how they would use it, and
-    whether they understand it. You're almost certain to discover a few
-    problems with your design that you wouldn't have discovered until
-    after you've written a whole lot of code.
+    Guidelines](http://wiki.eclipse.org/User_Interface_Guidelines).
 -   Feel free to use our utility classes. They are found in KIELER's
-    core projects, particularly `kieler.core` and `kieler.core.ui`. If
-    you have written code that you feel could well be part of the KIELER
-    core, tell your supervisor about it.
+    core projects, particularly `kieler.core` and `kieler.core.ui`.
 -   When creating new plug-ins, we have special conventions to be
     adhered to, summarized on the [Naming and
     Metadata](Naming_and_Metadata) page.
