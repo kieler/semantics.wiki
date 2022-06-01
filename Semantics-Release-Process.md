@@ -78,7 +78,7 @@ please follow these steps:
     nightly build, to force correct configuration or revert effects of a
     release cofiguration.
 
-7.  **Tell ~~Bamboo~~ to build the release.** Configure the build plan of
+7.  **~~Tell Bamboo to build the release.~~** Configure the build plan of
     the last release to build the new one. Change the following
     settings:
 
@@ -108,8 +108,8 @@ please follow these steps:
     -   [Downloads - KIELER SCCharts
         Product](Downloads)
 
-13. **Close the ~~Jira~~ version, set the new default version, and add a new
-    version.**
+13. **~~Close the Jira version, set the new default version, and add a new
+    version.~~**
     > Please note that the Jira ticket system was discontinued
 
 14. **Create a new Stream for the release in the Oomph setup.**
