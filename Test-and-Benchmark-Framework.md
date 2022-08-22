@@ -46,7 +46,7 @@ Note that `ignore` is set to `true` by default, which means that it must be set 
 explicitly to include new files/folders in the automatic testing
 process.
 
-Benchmarks
+Benchmarks (DEPRECATED)
 ==========
 
 Benchmarks are run similarly to test.
