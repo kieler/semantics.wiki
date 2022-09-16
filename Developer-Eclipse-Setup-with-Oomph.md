@@ -65,7 +65,7 @@ Wait until the setup is finished.
 Probably, Eclipse is still compiling some code but when this is finished as well, all error markers on the project should have disappeared.
 If the build ends up with "Project 'xyz' is missing required source folder: 'xtend-gen'" errors, please go to Project -> Clean..., select Clean all project and click Clean.
 This should fix this problem.
-When all project are buit, you can start a runtime Eclipse to test the actual KIELER end-user IDE.
+When all project are built, you can start a runtime Eclipse to test the actual KIELER end-user IDE.
 In the toolbar, click on the small arrow next to the green Start button.
 There should be an entry named KIELER in the Eclipse Application category. If not you should wait until the initial build has finished, then restart your Eclipse and try again.\
 [[img/oomph/run_configurations.png | width=550px]]\
