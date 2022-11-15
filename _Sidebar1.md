@@ -2,18 +2,17 @@
 
 * [What are SCCharts?](home)
 * [Quick Start Guide](quick-start-guide)
-* [Syntax Overview](syntax)
-* [KIELER Installation](downloads)
-* [VS Code Integration](vs-code-extensions)
+* [Download & Installation](downloads)
+* [VS Code Extension](vs-code-extensions)
 
 # Syntax references:
 
 * [Basic Syntax](Syntax)
 * [Annotations and Pragmas](https://github.com/kieler/semantics/wiki/Syntax:-Annotations-and-Pragmas)
-* [Dataflow regions](https://github.com/kieler/semantics/wiki/Syntax:-Dataflow)
-* [Hostcode embeddings](https://github.com/kieler/semantics/wiki/Syntax:-Hostcode)
+* [Dataflow](https://github.com/kieler/semantics/wiki/Syntax:-Dataflow)
+* [Hostcode](https://github.com/kieler/semantics/wiki/Syntax:-Hostcode)
 * [Timed Automata](https://github.com/kieler/semantics/wiki/Syntax:-Timed-Automata)
-* [Object Orientation in SCC](https://github.com/kieler/semantics/wiki/Syntax:-Object-Orientation)
+* [Object Orientation](https://github.com/kieler/semantics/wiki/Syntax:-Object-Orientation)
 ***
 * [LEGO Mindstorms](https://github.com/kieler/semantics/wiki/LEGO-Mindstorms---leJOS-and-SCCharts)
 * [leJOS](https://github.com/kieler/semantics/wiki/Syntax:-leJOS)
@@ -24,7 +23,6 @@
 * [Build KIELER without Eclipse](https://github.com/kieler/semantics/wiki/Building-KIELER-without-Eclipse)
 * [Semantics Release Process](https://github.com/kieler/semantics/wiki/Semantics-release-process)
 * [Automated Tests and Benchmarks](https://github.com/kieler/semantics/wiki/Test-and-Benchmark-Framework)
-* [Release Notes](https://github.com/kieler/semantics/wiki/Release-Notes)
 * [Legacy .sct Models](https://github.com/kieler/semantics/wiki/Converting-Legacy-Models-(sct))
 
 ***
