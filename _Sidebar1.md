@@ -1,4 +1,4 @@
-# Get started with KIELER:
+# General:
 
 * [What are SCCharts?](home)
 * [Quick Start Guide](quick-start-guide)
