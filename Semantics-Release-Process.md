@@ -78,11 +78,15 @@ To release a new version of the KIELER Semantics features and product, please fo
     Attach the p2 repository and the products (individually) to the release notes.
 
 11. **Upload the build artifacts to the RTSYS servers**
-    Upload and unpack the p2 repository to `updatesite/release-semantics-x.x.x/` (e.g. https://rtsys.informatik.uni-kiel.de/~kieler/updatesite/release-semantics-1.3.0/).
-    Upload the products to `files/release_sccharts_x.x.x/` (e.g. https://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.3.0/).
+    Connect to `kieler@aeon`.
+    Upload and unpack the p2 repository to `public_html/updatesite/release-semantics-x.x.x/` (e.g. https://rtsys.informatik.uni-kiel.de/~kieler/updatesite/release-semantics-1.3.0/).
+    Upload the products to `public_html/files/release_sccharts_x.x.x/` (e.g. https://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.3.0/).
 
 12. **Update top-level update site.**
     Adjust the update site URL in `compositeArtifacts.xml` and
     `compositeContent.xml` located in `updatesite/`.
+
+12. **Adjust 'Downloads' wiki page.**
+    Adjust the [Downloads](https://github.com/kieler/semantics/wiki/downloads) wiki page to reflect the latest release.
 
 15. **Send the word out to the mailing list and do a release party!**
