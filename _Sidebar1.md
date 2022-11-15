@@ -21,9 +21,9 @@
 
 * [Developer Eclipse Setup with Oomph](Developer-Eclipse-Setup-with-Oomph)
 * [Build KIELER without Eclipse](https://github.com/kieler/semantics/wiki/Building-KIELER-without-Eclipse)
-* [Semantics Release Process](https://github.com/kieler/semantics/wiki/Semantics-release-process)
 * [Automated Tests and Benchmarks](https://github.com/kieler/semantics/wiki/Test-and-Benchmark-Framework)
 * [Legacy .sct Models](https://github.com/kieler/semantics/wiki/Converting-Legacy-Models-(sct))
+* [Semantics Release Process](https://github.com/kieler/semantics/wiki/Semantics-release-process)
 
 ***
 <a href="https://github.com/kieler/semantics/wiki/Downloads" rel=""><img src="attachments/31162392/50823354.png" height="25" /></a>
