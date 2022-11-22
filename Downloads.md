@@ -32,6 +32,7 @@ After downloading KIELER, Mac OS **quarantines** the application and, for some 
 #### Apple Silicon
 
 The new Apple M1 and M2 chips use an ARM architecture, which requires additional steps to get our products build for x86 to run.
+
 **TODO**
 
 
