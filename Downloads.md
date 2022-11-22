@@ -13,65 +13,26 @@ Please consult the VS Code guide for [installation instructions](https://code.vi
 
 ## Eclipse Application
 
-SCCharts Editor and Compiler
-----------------------------
+The KIELER SCCharts product includes the SCCharts editor, compiler, and simulator. It further provides model checking capabilities, simulation visualization, an Esterel compiler, and a Lustre compiler.
 
-The [KIELER
-SCCharts](https://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/SCCharts)
-Product includes the SCCharts editor and compiler.
+-  **Release 1.3.0:** http://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.3.0/
+-  **Nightly Build:** https://rtsys.informatik.uni-kiel.de/~kieler/files/nightly/sccharts/
 
-**Release 1.2.0**
+### Requirements
 
-KIELER SCCharts Product [v.
-1.2.0](https://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/KIELER+SCCharts+Release+1.2)
-(2021-07-05, based on Eclipse 2021-06). Available platforms:
+- [Java Runtime Environment](http://www.java.com/), version 11 or greater.
+- x86 64bit OS, see [workaround for Apple silicon](#eclipse-update-sites).
 
--   Linux: [x86
-    64bit](http://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.2.0/sccharts_rca_1.2.0-linux.gtk.x86_64.tar.gz)
--   Mac OS X: [x86
-    64bit](http://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.2.0/sccharts_rca_1.2.0-macosx.cocoa.x86_64.tar.gz)
--   Windows: [x86
-    64bit](http://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.2.0/sccharts_rca_1.2.0-win32.win32.x86_64.zip)
+### Known Issues with Mac OS
 
-**Nightly Builds**
+After downloading KIELER, Mac OS **quarantines** the application and, for some reason, considers the app **broken** and wants you to move it into the Trash. Hence, if you want to use KIELER on your Mac, you have to remove the quarantine flag manually. You can use the following command: `xattr -rc com.apple.quarantine ./Kieler.app` or `xattr -rd com.apple.quarantine ./Kieler.app` depending on the Mac OS version.
 
--   [http://rtsys.informatik.uni-kiel.de/\~kieler/files/nightly/sccharts/](http://rtsys.informatik.uni-kiel.de/%7Ekieler/files/nightly/sccharts/)
+<img src="attachments/broken_kieler.png" width="150px"/>
 
+#### Apple Silicon
 
-Requirements
-============
-
--   [Java Runtime Environment](http://www.java.com/), version 11 or
-    greater.
-
-KIELER App on Mac OS
---------------------
-
-
-<table style="border: 2px solid #FEF3BD; background-color:#FFFDF4"><tr><td>
-
-<img src="attachments/broken_kieler.png" height="100px" style="float:right; margin:0px 25px"/>
-
-After downloading KIELER, Mac OS quarantines the application and, for
-some reason, considers the app broken and wants you to move it into the
-Trash.  
-Hence, if you want to use KIELER on your Mac, you have to remove the
-quarantine flag manually. You can use the following command:
-
-
-``` java
-xattr -rc com.apple.quarantine ./Kieler.app
-```
-
-or
-
-``` java
-xattr -rd com.apple.quarantine ./Kieler.app
-```
-
-depending on the Mac OS version.
-
-</td></tr></table>
+The new Apple M1 and M2 chips use an ARM architecture, which requires additional steps to get our products build for x86 to run.
+**TODO**
 
 
 ## Kieler Compiler Command-Line Interface
@@ -98,7 +59,7 @@ There is a version of each variant built for each major operating system (linux,
 ### Requirements
 
 - [Java Runtime Environment](http://www.java.com/), version 11 or greater.
-- x86 64bit OS, see [workaround for Apple silicon](https://github.com/kieler/semantics/wiki/downloads#eclipse-update-sites)
+- x86 64bit OS, see [workaround for Apple silicon](#apple-silicon).
 
 ## Eclipse Update Site
 
