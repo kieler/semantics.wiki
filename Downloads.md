@@ -3,14 +3,15 @@
 
 _Get news on new releases by subscribing to the [KIELER mailing list](https://lists.informatik.uni-kiel.de/mailman/listinfo/rt-kieler)._
 
-All download packages available on this page are subject to the [Eclipse
-Public License
-(EPL)](http://www.eclipse.org/org/documents/epl-v10.html). **Further
-licenses may apply** to bundled components as noted at
-the bottom of this page.
+All download packages available on this page are subject to the [Eclipse Public License (EPL)](http://www.eclipse.org/org/documents/epl-v10.html). Further licenses may apply to bundled components.
 
-Standalone Applications
-=======================
+## Visual Studio Code Extension
+
+The KIELER VS Code extension can be found at the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=kieler.keith-vscode) or on [Open VSX](https://open-vsx.org/extension/kieler/keith-vscode).
+
+Please consult the VS Code guide for [installation instructions](https://code.visualstudio.com/docs/editor/extension-marketplace).
+
+## Eclipse Application
 
 SCCharts Editor and Compiler
 ----------------------------
@@ -35,6 +36,13 @@ KIELER SCCharts Product [v.
 **Nightly Builds**
 
 -   [http://rtsys.informatik.uni-kiel.de/\~kieler/files/nightly/sccharts/](http://rtsys.informatik.uni-kiel.de/%7Ekieler/files/nightly/sccharts/)
+
+
+Requirements
+============
+
+-   [Java Runtime Environment](http://www.java.com/), version 11 or
+    greater.
 
 KIELER App on Mac OS
 --------------------
@@ -66,15 +74,12 @@ depending on the Mac OS version.
 </td></tr></table>
 
 
-Kieler Compiler Command-Line Interface
---------------------------------------
+## Kieler Compiler Command-Line Interface
 
 The KIELER Compiler CLI is a tool for compiling with KIELER.
 
--   **Release 1.2.0:**
-    <http://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.2.0/cli/>
--   **Nightly Build:**
-    <https://rtsys.informatik.uni-kiel.de/~kieler/files/nightly/sccharts/cli/>
+-   **Release 1.3.0:** http://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.3.0/cli/
+-   **Nightly Build:** https://rtsys.informatik.uni-kiel.de/~kieler/files/nightly/sccharts/cli/
 
 There are three variants available:
 
@@ -84,41 +89,23 @@ There are three variants available:
     to export models as diagrams.
 -   **scc** is a lean variant only for basic SCCharts compilation, it
     supports only *sctx* input and ships with basic code generation
-    systems.
+    systems and no diagram support.
 
-There is a version of each variant built for each major operating system
-(linux, osx, win). You can also download both variants as a platform
-independent executable jar archive.
+There is a version of each variant built for each major operating system (linux, osx, win). You can also download all variants as a platform independent executable jar archive.
 
 **`kico --help`** will print usage information.
 
+### Requirements
+
+- [Java Runtime Environment](http://www.java.com/), version 11 or greater.
+- x86 64bit OS, see [workaround for Apple silicon](https://github.com/kieler/semantics/wiki/downloads#eclipse-update-sites)
+
+## Eclipse Update Site
+
+Our Eclipse product is also available for installation into existing Eclipse installations via update site.
+
+- **Latest Release:** http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/
+- **Release 1.3.0:** http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/release-semantics-1.3.0/
+- **Nightly Build:** http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/nightly/semantics/
 
 
-Eclipse Update Sites
-====================
-
-Semantics Update Site
----------------------
-<img src="attachments/9471108/9765171.png" width="300px" style="float:right; margin:0px 25px"/>
-
-Install nightly builds of the KIELER features into your own Eclipse
-installation.
-
-**Release**
-
--   [KIELER Semantics
-    1.2.0](http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/release-semantics-1.2.0/)
-
-**Nightly Build**
-
--   <http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/nightly/semantics/>
-
-Our composite updatesite also provides always the latest release.
-
--   <http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/>
-
-Requirements
-============
-
--   [Java Runtime Environment](http://www.java.com/), version 11 or
-    greater.
