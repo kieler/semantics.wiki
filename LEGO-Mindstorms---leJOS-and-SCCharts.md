@@ -93,6 +93,8 @@ bluetooth (-b option) if this is the case.
 leJOS requires a 32 java installation as mentioned in the leJOS setup
 guide, Java 8 is confirmed to work.
 
+The LEGO Mindstorms site linked to for the Fantom Driver is a dead link, try [this one](https://www.lego.com/en-us/themes/mindstorms/downloads) instead.
+
 The setup.exe of the current LEGO Fantom driver for Windows (1.2.0) has
 an awkward issue. If you get an error message (Developer Error) because
 an .msi file could not be found, don't panic. The file is part of the
