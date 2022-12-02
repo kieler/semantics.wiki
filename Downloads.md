@@ -33,7 +33,7 @@ After downloading KIELER, Mac OS **quarantines** the application and, for some 
 
 The new Apple M1 and M2 chips use an ARM architecture, which requires additional steps to get our products build for x86 to run.
 
-Since we want to run a x86 Java application, we have to install a x86 Java (Java 19 also seems to work) via `arch -x86_64 brew install openjdk@17` (also mentioned [here](https://stackoverflow.com/questions/70220737/apache-directory-studio-on-apple-m1-silicon) on StackOverflow).
+In order to run a x86 Java application, you have to install a x86 Java (Java 19 also seems to work) via `arch -x86_64 brew install openjdk@17` (also mentioned [here](https://stackoverflow.com/questions/70220737/apache-directory-studio-on-apple-m1-silicon) on StackOverflow).
 A user-local brew installation may be required to execute the brew command above.
 After this, make sure the application actually uses it.
 This [StackOverflow thread](https://stackoverflow.com/questions/25753966/eclipse-jvm-shared-library-does-not-contain-the-jni-createjavavm-symbol/33477302#33477302) might give more insights how to do this.
