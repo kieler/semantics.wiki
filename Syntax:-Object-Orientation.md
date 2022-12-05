@@ -409,7 +409,7 @@ class Counter {
 Enums
 -----
 
-_UPCOMING 1.3 (NIGHTLY)_
+_SINCE 1.3_
 
 Even if enumerations are not a part of object orientation, they are
 added to SCCharts using the same object principle and notation.
