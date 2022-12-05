@@ -1,13 +1,13 @@
 
 The KIELER project provides two VS Code extensions:
 
-* klighd-vscode([klighd-vscode.vsix](https://rtsys.informatik.uni-kiel.de/~kieler/files/kieler_vscode/prerelease_0.0.3/klighd-vscode.vsix))
-* keith-vscode([keith-vscode.vsix](https://rtsys.informatik.uni-kiel.de/~kieler/files/kieler_vscode/prerelease_0.0.3/keith-vscode.vsix)) 
+* KLighD VS Code ([from VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=kieler.klighd-vscode) or [Open VSX Marketplace](https://open-vsx.org/extension/kieler/klighd-vscode))
+* KIELER VS Code, aka. keith-vscode ([from VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=kieler.keith-vscode) or [Open VSX Marketplace](https://open-vsx.org/extension/kieler/keith-vscode))
 
 which provide a diagram view (D) with several options (E) and a language server with
 compilation and simulation support.
 
-The language server provided by keith-vscode is consumed by
+The language server provided by KIELER VS Code is consumed by
 klighd-vscode to also work as a diagram server.
 
 1. [Downloads](https://github.com/kieler/semantics/wiki/VS-Code-Extensions#downloads)
@@ -18,24 +18,12 @@ klighd-vscode to also work as a diagram server.
 Downloads
 =========
 
-VS Code extensions: For now, you can find the extensions to manually
-install into VS Code
-[here](https://rtsys.informatik.uni-kiel.de/~kieler/files/kieler_vscode/prerelease_0.0.3/)
-or as direct links:
-
-
-[klighd-vscode.vsix](https://rtsys.informatik.uni-kiel.de/~kieler/files/kieler_vscode/prerelease_0.0.3/klighd-vscode.vsix)
-and
-[keith-vscode.vsix](https://rtsys.informatik.uni-kiel.de/~kieler/files/kieler_vscode/prerelease_0.0.3/keith-vscode.vsix)
-
-The Visual Studio Code Marketplace contains a different version of the
-klighd-vscode extension, please do not use that version for now, as the
-extensions linked here contain some not-yet-released features and fixes.
+VS Code extensions: Download the extensions from one of the official marketplaces, see [KLighD in VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=kieler.klighd-vscode), [KLighD in Open VSX Marketplace](https://open-vsx.org/extension/kieler/klighd-vscode), [KIELER from VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=kieler.keith-vscode), and [KIELER from Open VSX Marketplace](https://open-vsx.org/extension/kieler/keith-vscode)
 
 Using the VS Code extensions
 ============================
 
-Download the two vsix files and install them in your VS Code via
+Install the extensions directly via the Extensions view in your VS Code by searching for the IDs `kieler/klighd-vscode` and `kieler/keith-vscode` or download the two vsix files directly and install them in your VS Code via
 *Install from VSIX* in the view title menu of your *Extensions* view.
 
 Open a workspace or a folder that contains the files you want to work
