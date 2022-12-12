@@ -20,7 +20,7 @@ SCCharts Statemachine
 =====================
 
 Each SCChart starts with the keyword **scchart** followed by an
-ID**. **A ID can be any alpha-numerical combination, but must start with
+ID. An ID can be any alpha-numerical combination, but must start with
 an alphabetical character or an underscore (a single underscore is
 prohibited). However, underscores are used to identify auto-generated
 constructs, so the modeler should not use them as prefix.
