@@ -239,7 +239,7 @@ strategy. If the method body contains loops or is rather long it will
 not be inlined but kept as a function even in the generated code. As a
 consequence, this approach cannot handle method calls in a concurrent
 context that require interleaving because without inlining the method
-calla are considered atomic. Hence, some programs might be rejected by
+calls are considered atomic. Hence, some programs might be rejected by
 the compiler. You can annotate method declarations with **@inline** to
 advice the compiler to inline this method.  
 The priority-based approach will always inline all method calls.  
