@@ -16,6 +16,7 @@
 ***
 * [LEGO Mindstorms](https://github.com/kieler/semantics/wiki/LEGO-Mindstorms---leJOS-and-SCCharts)
 * [leJOS](https://github.com/kieler/semantics/wiki/Syntax:-leJOS)
+* [Simulation Visualization (KViz)](https://github.com/kieler/semantics/wiki/Simulation-Visualization-(KViz))
 
 # For KIELER Developers:
 
