@@ -110,7 +110,7 @@ For sensors, the port has to be on of S1, S2, S3, S4.
 <tr class="even">
 <td><strong>DrawInt,</strong> x, y</td>
 <td>Prints a interger to the given x and y coordinate on the LCD.</td>
-<td>outptu</td>
+<td>output</td>
 <td>int</td>
 <td><br />
 </td>
