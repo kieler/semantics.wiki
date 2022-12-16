@@ -93,8 +93,8 @@ scchart df#0603 {
 ## Skins (df\#1000, df\#1100)
 
 You can use customized skins instead of the standard referenced SCCharts
-actor diagram. Since we are using Klighd, you have to specify your actor
-in Klighd's Graph Syntax (.kgt). Once you have created a custom .kgt,
+actor diagram. Since we are using KLighD, you have to specify your actor
+in KLighD's Graph Syntax (.kgt). Once you have created a custom .kgt,
 you can add it to an SCChart with the `@figure` annotation. The
 annotation combined with a skinpath relative to the calling model points
 to the target .kgt.
@@ -120,8 +120,8 @@ scchart df#1000 {
 <img src="attachments/31162399/35750179.png" height="250" />
 
 For example: Imaging df\#0007 is annotated
-with `@figure "and2AN.kgt". Now df#1000 can set a skinpath pragma. Together they point to the .kgt that should be used as actor diagram. In this case, we get an and`
-with a negated input.
+with `@figure "and2AN.kgt"`.
+Now df#1000 can set a skinpath pragma. Together they point to the .kgt that should be used as actor diagram. In this case, we get an and with a negated input.
 
 Even if df\#0007 was not annotated, you can archive the same result if
 you annotate the `ref` declaration in df\#1000.:
