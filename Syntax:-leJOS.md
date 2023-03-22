@@ -135,8 +135,8 @@ For sensors, the port has to be on of S1, S2, S3, S4.
 </tr>
 <tr class="odd">
 <td><strong>LightSensor,</strong> port, percentValue</td>
-<td><p>Reads  the value of a light sensor.</p>
-<p>If percentValue is true, the a percent value is returned, based on the light sensor calibration.</p></td>
+<td><p>Reads the value of a light sensor.</p>
+<p>percentValue is an optinal parameter. If percentValue is true, the percent value is returned, based on the light sensor calibration (see CalibrateLightSensor). If it is false or not defined, the light value will range between 0 and 1023. </p></td>
 <td>input</td>
 <td>int</td>
 <td>percentValue is not available on EV3</td>
