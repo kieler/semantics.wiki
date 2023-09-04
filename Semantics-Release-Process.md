@@ -3,7 +3,7 @@ This document guides you through the steps needed to releasing a new version of 
 Prerequisites
 -------------
 
-You will need a terminal application, Python, Inkscape, Gimp, and a user account on the RTSYS servers.
+You will need a terminal application, Python v2, Inkscape, Gimp, and a user account on the RTSYS servers.
 
 Release Guide
 -----------------------
