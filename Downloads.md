@@ -31,6 +31,8 @@ After downloading KIELER, Mac OS **quarantines** the application and, for some 
 
 #### Apple Silicon
 
+_Important note: Starting with KIELER 1.4 we provide a dedicated AArch64 build for Macs using Apple silicon, which does NOT require the following steps!_
+
 The new Apple M1 and M2 chips use an ARM architecture, which requires additional steps to get our products build for x86 to run.
 
 In order to run a x86 Java application, you have to install a x86 Java (Java 19 also seems to work) via `arch -x86_64 brew install openjdk@17` (also mentioned [here](https://stackoverflow.com/questions/70220737/apache-directory-studio-on-apple-m1-silicon) on StackOverflow).
