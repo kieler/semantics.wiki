@@ -1,10 +1,8 @@
 > Related Publications:
 >
 > **[Towards Object-Oriented Modeling in
-> SCCharts](https://rtsys.informatik.uni-kiel.de/~biblio/downloads/papers/fdl19.pdf)**.
-> Alexander Schulz-Rosengarten and Steven Smyth and Michael Mendler. In
-> Proc. Forum on Specification and Design Languages (FDL ’19),
-> Southampton, UK, 2019.
+> SCCharts](https://rtsys.informatik.uni-kiel.de/~biblio/downloads/papers/tecs21.pdf)**.
+> Alexander Schulz-Rosengarten and Steven Smyth and Michael Mendler. Toward Object-oriented Modeling in SCCharts. ACM Transactions on Embedded Computing Systems, 20(4)May 2021
 
 Inheritance
 ===========
@@ -330,15 +328,15 @@ expected to be defined as typedef not a named struct.
 
   
 
-C Example
+### C Example (counter class)
 
 -   **[counter.c](attachments/65667658/99090439.c)**
 -   **[counter.h](attachments/65667658/99090440.h)**
 -   **[counter-application-c.sctx](attachments/65667658/99090441.sctx)**
 
+### Java Example (counter class)
 
-> *\#resource* includes external files in the compilation and simulation
-> of SCCharts.
+> Note: *\#resource* includes external files in the compilation and simulation of SCCharts.
 
 ``` sct
 #resource "Counter.java"
@@ -363,7 +361,61 @@ scchart HostCounterApplication {
   }
 }
 ```
-> *\#hostcode* allows the insertion of host code above the generated code.
+``` java
+class Counter {
+    private int value = 0;
+
+    public void increment() {
+        value++;
+    }
+    public void decrement() {
+        value--;
+    }
+    public int getValue() {
+        return value;
+    }
+}
+```
+
+The example above would schedule concurrent method calls in lexical order (and self-blocking) based on their declaration inside the ```host class``` definition.
+To model more advanced intra-instant scheduling protocols, scheduling directives or scheduling policies can be used.
+
+``` sct
+#resource "Counter.java"
+
+scchart HostCounterApplicationWithPolicy {
+
+  input bool CountUp
+  output int O
+
+  host class Counter {
+    policy CounterPolicy {
+      initial state count
+        if increment go to count
+        if decrement go to count
+        if getValue: increment, decrement go to read
+        go to count
+      
+      state read
+        if getValue go to read
+        go to count
+    }
+
+    void increment()
+    void decrement()
+    int getValue()
+  } counter
+  
+  region {initial state A "" if CountUp do counter.increment() go to A}
+  region {initial state A "" if !CountUp do counter.decrement() go to A}
+  region {initial state A "" do O = counter.getValue() go to A}
+}
+```
+
+### Java Example (built-in class)
+
+> Note: *\#hostcode* allows the insertion of host code above the generated code.
+> *schedule* declares scheduling directives, see [Smyth et al. DATE ’19](https://rtsys.informatik.uni-kiel.de/~biblio/downloads/papers/date19.pdf)
 
 ``` sct
 #hostcode "import java.util.List;"
@@ -386,24 +438,6 @@ scchart UsingJavaList {
   during do info = list.toString()
 }
 ```
-
-``` java
-class Counter {
-    private int value = 0;
-
-    public void increment() {
-        value++;
-    }
-    public void decrement() {
-        value--;
-    }
-    public int getValue() {
-        return value;
-    }
-}
-```
-
-
 
 
 Enums
