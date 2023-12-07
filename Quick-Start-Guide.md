@@ -13,6 +13,8 @@ following steps:
 
 # Installing KIELER
 
+**This guide uses the KIELER Eclipse product, if you want to use the KIELER VS Code extension, please follow [this](https://github.com/kieler/semantics/wiki/vs-code-extensions) guide.**
+
 
 [Download](Downloads)
 a suitable KIELER version for your operating system.  
