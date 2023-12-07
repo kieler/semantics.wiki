@@ -1,5 +1,7 @@
 _If you want to run or develop the semantics code base, please follow the [developer Eclipse setup with Oomph](Developer-Eclipse-Setup-with-Oomph)._
 
+**This guide uses the KIELER Eclipse product, if you want to use the KIELER VS Code extension, please follow [this](https://github.com/kieler/semantics/wiki/vs-code-extensions) guide.**
+
 Starting to model SCCharts with the KIELER tool usually includes the
 following steps:
 
@@ -12,9 +14,6 @@ following steps:
 <img src="attachments/31162395/50823359.png" height="250" />
 
 # Installing KIELER
-
-**This guide uses the KIELER Eclipse product, if you want to use the KIELER VS Code extension, please follow [this](https://github.com/kieler/semantics/wiki/vs-code-extensions) guide.**
-
 
 [Download](Downloads)
 a suitable KIELER version for your operating system.  
