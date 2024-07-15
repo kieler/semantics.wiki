@@ -62,7 +62,7 @@ the KIELER Compiler tree-view (A) in the KIELER view container.
 > in the diagram view.
 
 The current model in the current editor can be simulated by entering
-*Simulate current model with...* in the command palette (F1).
+*Simulation: Simulate current model with...* in the command palette (F1).
 Alternatively, this command can be accessed by clicking on the
 simulation icon (E) in the editor title menu (play button on the top
 right of the active editor).
