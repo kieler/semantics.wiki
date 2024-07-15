@@ -40,13 +40,13 @@ The KIELER view container can be opened by right-clicking the sidebar
 and selecting KIELER or by *View\>Open View...\>KIELER* via the menu.
 
 The current model in the current editor can be compiled by entering
-*Compile current model with...* in the command palette (F1 or ctrl+shift
+*KiCo: Compile current model with...* in the command palette (F1 or ctrl+shift
 \+ p). Alternatively, this command can be accessed by clicking on the
 compile icon (E) in the editor title menu (file with cogs on the top
 right of the active editor).
 
 The current model in the current editor can be simulated by entering
-*Simulate current model with...* in the command palette (F1).
+*Simulation: Simulate current model with...* in the command palette (F1).
 Alternatively, this command can be accessed by clicking on the simulate
 icon (E) in the editor title menu (play button). During simulation the
 current state is marked in red and taken transitions as well as states
