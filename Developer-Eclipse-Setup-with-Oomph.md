@@ -156,3 +156,10 @@ Tasks...` manually, to receive updates of the target platform and other
 definitions provided by the semantics Oomph setup.
 
 <img src="attachments/20153700/20153707.png" height="250" />
+
+### Notes for power users who also install KLighD (and ELK)
+If you want to use a local version of KLighD rather than the released artifacts you need to update the version number in the `semantics/build/pom.xml` e.g. `<klighd-version>3.0.3-SNAPSHOT</klighd-version>`.
+You will need to do the same for `pragmatics/build/pom.xml`
+If you also have ELK then you need to also update the version numbers in these files accordingly.
+In addition you need to change the ELK version number in `klighd/pom.xml`.
+In the rare case that you want to make changes to the pragmatics repository and use local changes there as well you also need to update the version number for it in the semantics pom.
