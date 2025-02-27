@@ -1,8 +1,6 @@
 <img src="attachments/31162395/50823359.png" height="250" />
 
 
-_Get news on new releases by subscribing to the [KIELER mailing list](https://lists.informatik.uni-kiel.de/mailman/listinfo/rt-kieler)._
-
 All download packages available on this page are subject to the [Eclipse Public License (EPL)](http://www.eclipse.org/org/documents/epl-v10.html). Further licenses may apply to bundled components.
 
 ## Visual Studio Code Extension
@@ -15,12 +13,11 @@ Please consult the VS Code guide for [installation instructions](https://code.vi
 
 The KIELER SCCharts product includes the SCCharts editor, compiler, and simulator. It further provides model checking capabilities, simulation visualization, an Esterel compiler, and a Lustre compiler.
 
--  **Release 1.3.0:** http://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.3.0/
--  **Nightly Build:** https://rtsys.informatik.uni-kiel.de/~kieler/files/nightly/sccharts/
+**[Releases](https://github.com/kieler/semantics/releases)**
 
 ### Requirements
 
-- [Java Runtime Environment](http://www.java.com/), version 11 or greater.
+- [Java Runtime Environment](http://www.java.com/), version 17 or greater.
 - x86 64bit OS, see [workaround for Apple silicon](#eclipse-update-sites).
 
 ### Known Issues with Mac OS
@@ -44,10 +41,6 @@ This [StackOverflow thread](https://stackoverflow.com/questions/25753966/eclipse
 ## Kieler Compiler Command-Line Interface
 
 The KIELER Compiler CLI is a tool for compiling with KIELER.
-
--   **Release 1.3.0:** http://rtsys.informatik.uni-kiel.de/~kieler/files/release_sccharts_1.3.0/cli/
--   **Nightly Build:** https://rtsys.informatik.uni-kiel.de/~kieler/files/nightly/sccharts/cli/
-
 There are three variants available:
 
 -   **kico** is a full-featured compiler supporting all languages and
@@ -64,7 +57,7 @@ There is a version of each variant built for each major operating system (linux,
 
 ### Requirements
 
-- [Java Runtime Environment](http://www.java.com/), version 11 or greater.
+- [Java Runtime Environment](http://www.java.com/), version 17 or greater.
 - x86 64bit OS, see [workaround for Apple silicon](#apple-silicon).
 
 ## Eclipse Update Site
