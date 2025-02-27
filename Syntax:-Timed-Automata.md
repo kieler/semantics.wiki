@@ -178,8 +178,7 @@ Dynamic Ticks
 Dynamic Ticks are based on an extended tick environment that provides
 *deltaT* and receives *sleepT.*
 
-The simulation in KIELER supports a dynamic ticks mode to test models
-using this feature.  
+The simulation in KIELER (only the Eclipse version) supports a dynamic ticks mode to test models using this feature.  
 In the simulation view switch mode to *Dynamic*, see screenshot below.
 
 <img src="attachments/65667891/65667908.png" height="400" />
