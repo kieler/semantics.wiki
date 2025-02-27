@@ -13,7 +13,7 @@ Please consult the VS Code guide for [installation instructions](https://code.vi
 
 The KIELER SCCharts product includes the SCCharts editor, compiler, and simulator. It further provides model checking capabilities, simulation visualization, an Esterel compiler, and a Lustre compiler.
 
-**[Releases](https://github.com/kieler/semantics/releases)**
+**[Release Downloads](https://github.com/kieler/semantics/releases)**
 
 ### Requirements
 
